@@ -153,6 +153,8 @@ public static partial class Holidays
         foreach (var entry in archive.Entries)
         {
             var outputEntry = outputArchive.CreateEntry(entry.FullName);
+            // CreateEntry stamps the current time, which would make identical exports differ
+            outputEntry.LastWriteTime = entry.LastWriteTime;
 
             if (entry.FullName == "xl/worksheets/sheet1.xml")
             {
@@ -233,6 +235,8 @@ public static partial class Holidays
         foreach (var entry in archive.Entries)
         {
             var outputEntry = outputArchive.CreateEntry(entry.FullName);
+            // CreateEntry stamps the current time, which would make identical exports differ
+            outputEntry.LastWriteTime = entry.LastWriteTime;
 
             if (entry.FullName == "xl/worksheets/sheet1.xml")
             {

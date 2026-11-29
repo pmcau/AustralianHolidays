@@ -75,4 +75,33 @@ public class RegressionTests
         await Assert.That(christmasAdditional).IsEqualTo(2);
         await Assert.That(uids.Distinct().Count()).IsEqualTo(uids.Count);
     }
+
+    // Excel exports used to stamp every zip entry with the current time, so two identical exports
+    // either side of a 2 second boundary (the resolution of a zip timestamp) differed. Every entry
+    // must instead carry the fixed timestamp it has in the template.
+    [Test]
+    public async Task ExcelEntriesKeepTemplateTimestamps()
+    {
+        await using var template = typeof(Holidays).Assembly.GetManifestResourceStream("AustralianHolidays.Resources.HolidayTemplate.xlsx")!;
+        using var templateArchive = new ZipArchive(template);
+        var expected = templateArchive.Entries.ToDictionary(_ => _.FullName, _ => _.LastWriteTime);
+
+        State[] states = [State.NSW, State.VIC];
+        byte[][] exports =
+        [
+            await Holidays.ExportToExcel(State.NSW, 2025),
+            await Holidays.ExportToExcel(states, 2025),
+            await SchoolHolidays.ExportToExcel(State.NSW, 2025),
+            await SchoolHolidays.ExportToExcel(states, 2025)
+        ];
+
+        foreach (var export in exports)
+        {
+            using var archive = new ZipArchive(new MemoryStream(export));
+            foreach (var entry in archive.Entries)
+            {
+                await Assert.That(entry.LastWriteTime).IsEqualTo(expected[entry.FullName]);
+            }
+        }
+    }
 }
