@@ -8,7 +8,7 @@
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
-    <PackageVersion Include="TUnit" Version="1.90.0" />
+    <PackageVersion Include="TUnit" Version="1.90.2" />
     <PackageVersion Include="Polyfill" Version="12.0.0" />
     <PackageVersion Include="ProjectDefaults" Version="1.0.191" />
     <PackageVersion Include="ProjectFiles" Version="1.6.0" />
@@ -23,10 +23,10 @@
     <PackageVersion Include="Markdig.Signed" Version="1.6.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.TestHost" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Playwright" Version="1.65.1" />
+    <PackageVersion Include="Microsoft.Playwright" Version="1.65.2" />
     <PackageVersion Include="Verify.Playwright" Version="3.3.0" />
     <PackageVersion Include="Argon" Version="0.38.2" />
-    <PackageVersion Include="DiffEngine" Version="21.2.1" />
+    <PackageVersion Include="DiffEngine" Version="21.2.2" />
     <PackageVersion Include="EmptyFiles" Version="8.20.1" />
     <PackageVersion Include="SimpleInfoName" Version="3.2.1" />
   </ItemGroup>
