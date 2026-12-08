@@ -1,7 +1,7 @@
 public class HolidayLogicMarkdownTests
 {
-    static readonly string markdownFile = Path.Combine(ProjectFiles.SolutionDirectory,"../", "holiday-logic.include.md");
-    static readonly string wwwrootPath = Path.Combine(ProjectFiles.SolutionDirectory, "AustralianHolidays.Web", "wwwroot");
+    static readonly string markdownFile = ProjectFiles.SolutionDirectory + "../holiday-logic.include.md";
+    static readonly string wwwrootPath = ProjectFiles.SolutionDirectory + "AustralianHolidays.Web/wwwroot";
     static readonly string holidayLogicHtml = Path.Combine(wwwrootPath, "holiday-logic.html");
     static readonly string holidayLogicCollapsibleHtml = Path.Combine(wwwrootPath, "holiday-logic-collapsible.html");
     const string splitMarker = "## Public Holiday Substitution Rules";
