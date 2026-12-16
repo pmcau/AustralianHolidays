@@ -1,3 +1,4 @@
+// ReSharper disable RedundantArgumentDefaultValue
 public class AlwaysHolidayServiceTests
 {
     #region AlwaysHolidayServiceUsage
@@ -9,7 +10,7 @@ public class AlwaysHolidayServiceTests
         var result = service.ForYears(2023, 1).ToList();
 
         await Assert.That(result.Count).IsEqualTo(8 * 365); // 8 states * 365 days
-        await Assert.That(result.All(item => item.name == "Holiday")).IsTrue();
+        await Assert.That(result.All(_ => _.name == "Holiday")).IsTrue();
     }
 
     #endregion
@@ -21,7 +22,7 @@ public class AlwaysHolidayServiceTests
         var result = service.ForYears(2023, 1).ToList();
 
         await Assert.That(result.Count).IsEqualTo(8 * 365); // 8 states * 365 days
-        await Assert.That(result.All(item => item.name == "Holiday")).IsTrue();
+        await Assert.That(result.All(_ => _.name == "Holiday")).IsTrue();
     }
 
     [Test]
@@ -31,7 +32,7 @@ public class AlwaysHolidayServiceTests
         var result = service.ForYears(State.NSW, 2023, 1).ToList();
 
         await Assert.That(result.Count).IsEqualTo(365);
-        await Assert.That(result.All(item => item.name == "Holiday")).IsTrue();
+        await Assert.That(result.All(_ => _.name == "Holiday")).IsTrue();
     }
 
     [Test]
@@ -41,7 +42,7 @@ public class AlwaysHolidayServiceTests
         var result = service.NationalForYears(2023, 1).ToList();
 
         await Assert.That(result.Count).IsEqualTo(365);
-        await Assert.That(result.All(item => item.name == "Holiday")).IsTrue();
+        await Assert.That(result.All(_ => _.name == "Holiday")).IsTrue();
     }
 
     [Test]
@@ -93,6 +94,6 @@ public class AlwaysHolidayServiceTests
         var result = service.ForAct(2023);
 
         await Assert.That(result.Count).IsEqualTo(365);
-        await Assert.That(result.Values.All(name => name == "ACT Holiday")).IsTrue();
+        await Assert.That(result.Values.All(_ => _ == "ACT Holiday")).IsTrue();
     }
 }

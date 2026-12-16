@@ -52,8 +52,8 @@ public static partial class Holidays
         holidays
             .GroupBy(_ => _.date)
             .ToFrozenDictionary(
-                group => group.Key,
-                group => string.Join(" and ", group.Select(_ => _.name).Distinct()));
+                _ => _.Key,
+                _ => string.Join(" and ", _.Select(_ => _.name).Distinct()));
 
     /// <summary>
     /// Retrieves public holidays for all states over a specified range of years.

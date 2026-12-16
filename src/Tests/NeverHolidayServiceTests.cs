@@ -1,3 +1,4 @@
+// ReSharper disable RedundantArgumentDefaultValue
 public class NeverHolidayServiceTests
 {
     #region NeverHolidayServiceUsage

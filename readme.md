@@ -1044,10 +1044,10 @@ public async Task AlwaysHolidayServiceUsage()
     var result = service.ForYears(2023, 1).ToList();
 
     await Assert.That(result.Count).IsEqualTo(8 * 365); // 8 states * 365 days
-    await Assert.That(result.All(item => item.name == "Holiday")).IsTrue();
+    await Assert.That(result.All(_ => _.name == "Holiday")).IsTrue();
 }
 ```
-<sup><a href='/src/Tests/AlwaysHolidayServiceTests.cs#L3-L15' title='Snippet source file'>snippet source</a> | <a href='#snippet-AlwaysHolidayServiceUsage' title='Start of snippet'>anchor</a></sup>
+<sup><a href='/src/Tests/AlwaysHolidayServiceTests.cs#L4-L16' title='Snippet source file'>snippet source</a> | <a href='#snippet-AlwaysHolidayServiceUsage' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
 
@@ -1070,7 +1070,7 @@ public async Task NeverHolidayServiceUsage()
     await Assert.That(service.IsNswHoliday(date)).IsFalse();
 }
 ```
-<sup><a href='/src/Tests/NeverHolidayServiceTests.cs#L3-L17' title='Snippet source file'>snippet source</a> | <a href='#snippet-NeverHolidayServiceUsage' title='Start of snippet'>anchor</a></sup>
+<sup><a href='/src/Tests/NeverHolidayServiceTests.cs#L4-L18' title='Snippet source file'>snippet source</a> | <a href='#snippet-NeverHolidayServiceUsage' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
 

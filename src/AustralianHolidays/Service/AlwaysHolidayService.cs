@@ -51,7 +51,9 @@ public class AlwaysHolidayService(TimeProvider? timeProvider = null) :
 
     public override IReadOnlyDictionary<Date, string> ForAct(int year) =>
         GetDates(year, 1)
-            .ToDictionary(_ => _, _ => "ACT Holiday");
+            .ToDictionary(
+                _ => _,
+                _ => "ACT Holiday");
 
     public override bool IsNationalHoliday(Date date) => true;
 
@@ -86,7 +88,9 @@ public class AlwaysHolidayService(TimeProvider? timeProvider = null) :
 
     public override IReadOnlyDictionary<Date, string> ForNsw(int year) =>
         GetDates(year, 1)
-            .ToDictionary(_ => _, _ => "NSW Holiday");
+            .ToDictionary(
+                _ => _,
+                _ => "NSW Holiday");
 
     public override bool IsNtHoliday(Date date) => true;
 
@@ -98,7 +102,9 @@ public class AlwaysHolidayService(TimeProvider? timeProvider = null) :
 
     public override IReadOnlyDictionary<Date, string> ForNt(int year) =>
         GetDates(year, 1)
-            .ToDictionary(_ => _, _ => "NT Holiday");
+            .ToDictionary(
+                _ => _,
+                _ => "NT Holiday");
 
     public override bool IsQldHoliday(Date date) => true;
 
@@ -110,7 +116,9 @@ public class AlwaysHolidayService(TimeProvider? timeProvider = null) :
 
     public override IReadOnlyDictionary<Date, string> ForQld(int year) =>
         GetDates(year, 1)
-            .ToDictionary(_ => _, _ => "QLD Holiday");
+            .ToDictionary(
+                _ => _,
+                _ => "QLD Holiday");
 
     public override bool IsSaHoliday(Date date) => true;
 
@@ -122,7 +130,9 @@ public class AlwaysHolidayService(TimeProvider? timeProvider = null) :
 
     public override IReadOnlyDictionary<Date, string> ForSa(int year) =>
         GetDates(year, 1)
-            .ToDictionary(_ => _, _ => "SA Holiday");
+            .ToDictionary(
+                _ => _,
+                _ => "SA Holiday");
 
     public override bool IsTasHoliday(Date date) => true;
 
@@ -134,7 +144,9 @@ public class AlwaysHolidayService(TimeProvider? timeProvider = null) :
 
     public override IReadOnlyDictionary<Date, string> ForTas(int year) =>
         GetDates(year, 1)
-            .ToDictionary(_ => _, _ => "TAS Holiday");
+            .ToDictionary(
+                _ => _,
+                _ => "TAS Holiday");
 
     public override bool IsVicHoliday(Date date) => true;
 
@@ -146,7 +158,9 @@ public class AlwaysHolidayService(TimeProvider? timeProvider = null) :
 
     public override IReadOnlyDictionary<Date, string> ForVic(int year) =>
         GetDates(year, 1)
-            .ToDictionary(_ => _, _ => "VIC Holiday");
+            .ToDictionary(
+                _ => _,
+                _ => "VIC Holiday");
 
     public override bool IsWaHoliday(Date date) => true;
 
@@ -158,5 +172,7 @@ public class AlwaysHolidayService(TimeProvider? timeProvider = null) :
 
     public override IReadOnlyDictionary<Date, string> ForWa(int year) =>
         GetDates(year, 1)
-            .ToDictionary(_ => _, _ => "WA Holiday");
+            .ToDictionary(
+                _ => _,
+                _ => "WA Holiday");
 }
