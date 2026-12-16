@@ -3,7 +3,6 @@
     Jan 27 Mon - Australia Day (observed)
     Mar 10 Mon - Eight Hours Day
     Apr 18 Fri - Good Friday
-    Apr 20 Sun - Easter Sunday
     Apr 21 Mon - Easter Monday
     Apr 22 Tue - Easter Tuesday (Government employees only)
     Apr 25 Fri - Anzac Day
@@ -15,14 +14,12 @@
     Jan 26 Mon - Australia Day
     Mar 09 Mon - Eight Hours Day
     Apr 03 Fri - Good Friday
-    Apr 05 Sun - Easter Sunday
     Apr 06 Mon - Easter Monday
     Apr 07 Tue - Easter Tuesday (Government employees only)
     Apr 25 Sat - Anzac Day
     Jun 08 Mon - King's Birthday
     Dec 25 Fri - Christmas Day
-    Dec 26 Sat - Boxing Day
-    Dec 28 Mon - Christmas (additional)
+    Dec 28 Mon - Boxing Day (observed)
 2027
     Jan 01 Fri - New Year's Day
     Jan 26 Tue - Australia Day
@@ -34,9 +31,8 @@
     Apr 25 Sun - Anzac Day
     Jun 14 Mon - King's Birthday
     Dec 25 Sat - Christmas Day
-    Dec 26 Sun - Boxing Day
     Dec 27 Mon - Christmas (additional)
-    Dec 28 Tue - Christmas (additional)
+    Dec 28 Tue - Boxing Day (observed)
 2028
     Jan 03 Mon - New Year's Day (observed)
     Jan 26 Wed - Australia Day

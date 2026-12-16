@@ -2,7 +2,6 @@
 2024 Jan 26 Fri Australia Day
 2024 Mar 11 Mon Eight Hours Day
 2024 Mar 29 Fri Good Friday
-2024 Mar 31 Sun Easter Sunday
 2024 Apr 01 Mon Easter Monday
 2024 Apr 02 Tue Easter Tuesday (Government employees only)
 2024 Apr 25 Thu Anzac Day
@@ -13,7 +12,6 @@
 2025 Jan 27 Mon Australia Day (observed)
 2025 Mar 10 Mon Eight Hours Day
 2025 Apr 18 Fri Good Friday
-2025 Apr 20 Sun Easter Sunday
 2025 Apr 21 Mon Easter Monday
 2025 Apr 22 Tue Easter Tuesday (Government employees only)
 2025 Apr 25 Fri Anzac Day
@@ -24,14 +22,12 @@
 2026 Jan 26 Mon Australia Day
 2026 Mar 09 Mon Eight Hours Day
 2026 Apr 03 Fri Good Friday
-2026 Apr 05 Sun Easter Sunday
 2026 Apr 06 Mon Easter Monday
 2026 Apr 07 Tue Easter Tuesday (Government employees only)
 2026 Apr 25 Sat Anzac Day
 2026 Jun 08 Mon King's Birthday
 2026 Dec 25 Fri Christmas Day
-2026 Dec 26 Sat Boxing Day
-2026 Dec 28 Mon Christmas (additional)
+2026 Dec 28 Mon Boxing Day (observed)
 2027 Jan 01 Fri New Year's Day
 2027 Jan 26 Tue Australia Day
 2027 Mar 08 Mon Eight Hours Day
@@ -42,9 +38,8 @@
 2027 Apr 25 Sun Anzac Day
 2027 Jun 14 Mon King's Birthday
 2027 Dec 25 Sat Christmas Day
-2027 Dec 26 Sun Boxing Day
 2027 Dec 27 Mon Christmas (additional)
-2027 Dec 28 Tue Christmas (additional)
+2027 Dec 28 Tue Boxing Day (observed)
 2028 Jan 03 Mon New Year's Day (observed)
 2028 Jan 26 Wed Australia Day
 2028 Mar 13 Mon Eight Hours Day
@@ -99,9 +94,8 @@
 2032 Apr 25 Sun Anzac Day
 2032 Jun 14 Mon King's Birthday
 2032 Dec 25 Sat Christmas Day
-2032 Dec 26 Sun Boxing Day
 2032 Dec 27 Mon Christmas (additional)
-2032 Dec 28 Tue Christmas (additional)
+2032 Dec 28 Tue Boxing Day (observed)
 2033 Jan 03 Mon New Year's Day (observed)
 2033 Jan 26 Wed Australia Day
 2033 Mar 14 Mon Eight Hours Day

@@ -149,6 +149,69 @@ public class RegressionTests
         await Assert.That(new Date(2027, 1, 1).IsTasHoliday()).IsTrue();
     }
 
+    // Statutory Holidays Act 2000 (Tas) s 4(i)-(j): Christmas Day stays on 25 December and a weekend one adds the
+    // following Monday or Tuesday. A weekend Boxing Day moves to the following Monday or Tuesday instead.
+    [Test]
+    public async Task TasWeekendBoxingDayMovesAndWeekendChristmasAddsDay()
+    {
+        // 2026: Christmas Friday, Boxing Day Saturday.
+        await Assert.That(new Date(2026, 12, 25).IsTasHoliday()).IsTrue();
+        await Assert.That(new Date(2026, 12, 26).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2026, 12, 28).IsTasHoliday(out var name2026)).IsTrue();
+        await Assert.That(name2026).IsEqualTo("Boxing Day (observed)");
+
+        // 2027: Christmas Saturday, Boxing Day Sunday.
+        await Assert.That(new Date(2027, 12, 25).IsTasHoliday(out var christmas2027)).IsTrue();
+        await Assert.That(christmas2027).IsEqualTo("Christmas Day");
+        await Assert.That(new Date(2027, 12, 26).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2027, 12, 27).IsTasHoliday(out var additional2027)).IsTrue();
+        await Assert.That(additional2027).IsEqualTo("Christmas (additional)");
+        await Assert.That(new Date(2027, 12, 28).IsTasHoliday(out var boxing2027)).IsTrue();
+        await Assert.That(boxing2027).IsEqualTo("Boxing Day (observed)");
+
+        // 2022: Christmas Sunday, Boxing Day Monday.
+        await Assert.That(new Date(2022, 12, 25).IsTasHoliday()).IsTrue();
+        await Assert.That(new Date(2022, 12, 26).IsTasHoliday(out var boxing2022)).IsTrue();
+        await Assert.That(boxing2022).IsEqualTo("Boxing Day");
+        await Assert.That(new Date(2022, 12, 27).IsTasHoliday(out var additional2022)).IsTrue();
+        await Assert.That(additional2022).IsEqualTo("Christmas (additional)");
+    }
+
+    // The Statutory Holidays Amendment Act 2026 (Tas) added Easter Sunday from 9 October 2026, after Easter 2026.
+    [Test]
+    public async Task TasEasterSundayFrom2027()
+    {
+        await Assert.That(new Date(2025, 4, 20).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2026, 4, 5).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2027, 3, 28).IsTasHoliday(out var name)).IsTrue();
+        await Assert.That(name).IsEqualTo("Easter Sunday");
+    }
+
+    // Before the Statutory Holidays Amendment Act 2010 (applied 3 December 2010) a weekend Christmas Day moved to
+    // the following Monday or Tuesday too.
+    [Test]
+    public async Task TasWeekendChristmasDayMovedBefore2010()
+    {
+        // 2004: Christmas Saturday, Boxing Day Sunday.
+        await Assert.That(new Date(2004, 12, 25).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2004, 12, 26).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2004, 12, 27).IsTasHoliday(out var christmas2004)).IsTrue();
+        await Assert.That(christmas2004).IsEqualTo("Christmas Day (observed)");
+        await Assert.That(new Date(2004, 12, 28).IsTasHoliday(out var boxing2004)).IsTrue();
+        await Assert.That(boxing2004).IsEqualTo("Boxing Day (observed)");
+
+        // 2005: Christmas Sunday, Boxing Day Monday.
+        await Assert.That(new Date(2005, 12, 25).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2005, 12, 26).IsTasHoliday()).IsTrue();
+        await Assert.That(new Date(2005, 12, 27).IsTasHoliday(out var christmas2005)).IsTrue();
+        await Assert.That(christmas2005).IsEqualTo("Christmas Day (observed)");
+
+        // 2010 is under the amended Act: Saturday 25 December stays a holiday.
+        await Assert.That(new Date(2010, 12, 25).IsTasHoliday()).IsTrue();
+        await Assert.That(new Date(2010, 12, 27).IsTasHoliday()).IsTrue();
+        await Assert.That(new Date(2010, 12, 28).IsTasHoliday()).IsTrue();
+    }
+
     // Queensland moved a weekend New Year's Day to the Monday until 2010. The Holidays Amendment Act 2010
     // made both 1 and 3 January 2011 holidays, and from Christmas 2011 the Holidays Act 1983 adds the Monday.
     [Test]

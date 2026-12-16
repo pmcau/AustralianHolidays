@@ -84,7 +84,7 @@
 <li>South Australia</li>
 </ul>
 <h3>Christmas Day (25th December) and Boxing Day (26 December)</h3>
-<p><strong>Most States</strong> (NSW, VIC, TAS, WA, ACT, QLD, NT)</p>
+<p><strong>Most States</strong> (NSW, VIC, WA, ACT, QLD, NT)</p>
 <ul>
 <li>Christmas Day (25 December) and Boxing Day (26th December) are always observed on their actual dates</li>
 <li>When either or both fall on a weekend, additional weekday holidays are provided:
@@ -99,6 +99,28 @@
 <li><strong>2027</strong>: Christmas Saturday, Boxing Day Sunday → Monday 27th December and Tuesday 28th December are both &quot;Christmas (additional)&quot;</li>
 </ul>
 </li>
+</ul>
+<p><strong>Tasmania</strong> - Additional day for Christmas, substitution for Boxing Day</p>
+<ul>
+<li>25th December is always &quot;Christmas Day&quot;
+<ul>
+<li>If it falls on Saturday → Monday 27th December is &quot;Christmas (additional)&quot;</li>
+<li>If it falls on Sunday → Tuesday 27th December is &quot;Christmas (additional)&quot;</li>
+</ul>
+</li>
+<li>26th December is &quot;Boxing Day&quot; when it is a weekday
+<ul>
+<li>If it falls on Saturday → Monday 28th December is &quot;Boxing Day (observed)&quot; and the Saturday is not a holiday</li>
+<li>If it falls on Sunday → Tuesday 28th December is &quot;Boxing Day (observed)&quot; and the Sunday is not a holiday</li>
+</ul>
+</li>
+<li>Examples:
+<ul>
+<li><strong>2026</strong>: Christmas Friday, Boxing Day Saturday → Friday 25th and Monday 28th December</li>
+<li><strong>2027</strong>: Christmas Saturday, Boxing Day Sunday → Saturday 25th, Monday 27th and Tuesday 28th December</li>
+</ul>
+</li>
+<li>Before the Statutory Holidays Amendment Act 2010 a weekend Christmas Day also moved to the 27th, as &quot;Christmas Day (observed)&quot;</li>
 </ul>
 <p><strong>South Australia</strong> - Special &quot;Proclamation Day&quot; rules</p>
 <ul>

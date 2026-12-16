@@ -206,11 +206,6 @@
   },
   {
     "date": "2026-04-05",
-    "state": "TAS",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-05",
     "state": "VIC",
     "name": "Easter Sunday"
   },
@@ -496,11 +491,6 @@
   },
   {
     "date": "2026-12-26",
-    "state": "TAS",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-26",
     "state": "VIC",
     "name": "Boxing Day"
   },
@@ -537,7 +527,7 @@
   {
     "date": "2026-12-28",
     "state": "TAS",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (observed)"
   },
   {
     "date": "2026-12-28",
@@ -1066,11 +1056,6 @@
   },
   {
     "date": "2027-12-26",
-    "state": "TAS",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2027-12-26",
     "state": "VIC",
     "name": "Boxing Day"
   },
@@ -1142,7 +1127,7 @@
   {
     "date": "2027-12-28",
     "state": "TAS",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (observed)"
   },
   {
     "date": "2027-12-28",

@@ -105,7 +105,7 @@ ANZAC Day is always observed on 25th April, regardless of the day of the week. N
 
 ### Christmas Day (25th December) and Boxing Day (26 December)
 
-**Most States** (NSW, VIC, TAS, WA, ACT, QLD, NT)
+**Most States** (NSW, VIC, WA, ACT, QLD, NT)
 
 - Christmas Day (25 December) and Boxing Day (26th December) are always observed on their actual dates
 - When either or both fall on a weekend, additional weekday holidays are provided:
@@ -114,6 +114,19 @@ ANZAC Day is always observed on 25th April, regardless of the day of the week. N
 - Examples:
   - **2026**: Christmas Friday, Boxing Day Saturday → Monday 28th December is "Christmas (additional)"
   - **2027**: Christmas Saturday, Boxing Day Sunday → Monday 27th December and Tuesday 28th December are both "Christmas (additional)"
+
+**Tasmania** - Additional day for Christmas, substitution for Boxing Day
+
+- 25th December is always "Christmas Day"
+  - If it falls on Saturday → Monday 27th December is "Christmas (additional)"
+  - If it falls on Sunday → Tuesday 27th December is "Christmas (additional)"
+- 26th December is "Boxing Day" when it is a weekday
+  - If it falls on Saturday → Monday 28th December is "Boxing Day (observed)" and the Saturday is not a holiday
+  - If it falls on Sunday → Tuesday 28th December is "Boxing Day (observed)" and the Sunday is not a holiday
+- Examples:
+  - **2026**: Christmas Friday, Boxing Day Saturday → Friday 25th and Monday 28th December
+  - **2027**: Christmas Saturday, Boxing Day Sunday → Saturday 25th, Monday 27th and Tuesday 28th December
+- Before the Statutory Holidays Amendment Act 2010 a weekend Christmas Day also moved to the 27th, as "Christmas Day (observed)"
 
 **South Australia** - Special "Proclamation Day" rules
 

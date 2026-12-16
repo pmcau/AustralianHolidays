@@ -126,7 +126,7 @@ ANZAC Day is always observed on 25th April, regardless of the day of the week. N
 
 ### Christmas Day (25th December) and Boxing Day (26 December)
 
-**Most States** (NSW, VIC, TAS, WA, ACT, QLD, NT)
+**Most States** (NSW, VIC, WA, ACT, QLD, NT)
 
 - Christmas Day (25 December) and Boxing Day (26th December) are always observed on their actual dates
 - When either or both fall on a weekend, additional weekday holidays are provided:
@@ -135,6 +135,19 @@ ANZAC Day is always observed on 25th April, regardless of the day of the week. N
 - Examples:
   - **2026**: Christmas Friday, Boxing Day Saturday → Monday 28th December is "Christmas (additional)"
   - **2027**: Christmas Saturday, Boxing Day Sunday → Monday 27th December and Tuesday 28th December are both "Christmas (additional)"
+
+**Tasmania** - Additional day for Christmas, substitution for Boxing Day
+
+- 25th December is always "Christmas Day"
+  - If it falls on Saturday → Monday 27th December is "Christmas (additional)"
+  - If it falls on Sunday → Tuesday 27th December is "Christmas (additional)"
+- 26th December is "Boxing Day" when it is a weekday
+  - If it falls on Saturday → Monday 28th December is "Boxing Day (observed)" and the Saturday is not a holiday
+  - If it falls on Sunday → Tuesday 28th December is "Boxing Day (observed)" and the Sunday is not a holiday
+- Examples:
+  - **2026**: Christmas Friday, Boxing Day Saturday → Friday 25th and Monday 28th December
+  - **2027**: Christmas Saturday, Boxing Day Sunday → Saturday 25th, Monday 27th and Tuesday 28th December
+- Before the Statutory Holidays Amendment Act 2010 a weekend Christmas Day also moved to the 27th, as "Christmas Day (observed)"
 
 **South Australia** - Special "Proclamation Day" rules
 
@@ -781,15 +794,16 @@ var md = await Holidays.ExportToMarkdown(state);
 | Australia Day                     | `Mon 26 Jan` | `Tue 26 Jan` | `Wed 26 Jan` | `Fri 26 Jan` |              | 
 | Australia Day<br>(observed)       |              |              |              |              | `Mon 28 Jan` | 
 | Eight Hours Day                   | `Mon 09 Mar` | `Mon 08 Mar` | `Mon 13 Mar` | `Mon 12 Mar` | `Mon 11 Mar` | 
+| Easter Sunday                     |              | `Sun 28 Mar` | `Sun 16 Apr` | `Sun 01 Apr` | `Sun 21 Apr` | 
 | Good Friday                       | `Fri 03 Apr` | `Fri 26 Mar` | `Fri 14 Apr` | `Fri 30 Mar` | `Fri 19 Apr` | 
-| Easter Sunday                     | `Sun 05 Apr` | `Sun 28 Mar` | `Sun 16 Apr` | `Sun 01 Apr` | `Sun 21 Apr` | 
 | Easter Monday                     | `Mon 06 Apr` | `Mon 29 Mar` | `Mon 17 Apr` | `Mon 02 Apr` | `Mon 22 Apr` | 
 | Easter Tuesday<br>(Government employees only) | `Tue 07 Apr` | `Tue 30 Mar` | `Tue 18 Apr` | `Tue 03 Apr` | `Tue 23 Apr` | 
 | Anzac Day                         | `Sat 25 Apr` | `Sun 25 Apr` | `Tue 25 Apr` | `Wed 25 Apr` | `Thu 25 Apr` | 
 | King's Birthday                   | `Mon 08 Jun` | `Mon 14 Jun` | `Mon 12 Jun` | `Mon 11 Jun` | `Mon 10 Jun` | 
 | Christmas Day                     | `Fri 25 Dec` | `Sat 25 Dec` | `Mon 25 Dec` | `Tue 25 Dec` | `Wed 25 Dec` | 
-| Boxing Day                        | `Sat 26 Dec` | `Sun 26 Dec` | `Tue 26 Dec` | `Wed 26 Dec` | `Thu 26 Dec` | 
-| Christmas<br>(additional)         | `Mon 28 Dec` | `Mon 27 Dec`<br>`Tue 28 Dec` |              |              |              | 
+| Boxing Day                        |              |              | `Tue 26 Dec` | `Wed 26 Dec` | `Thu 26 Dec` | 
+| Christmas<br>(additional)         |              | `Mon 27 Dec` |              |              |              | 
+| Boxing Day<br>(observed)          | `Mon 28 Dec` | `Tue 28 Dec` |              |              |              | 
 <!-- endInclude -->
 
 

@@ -206,11 +206,6 @@
   },
   {
     Item1: 2024-03-31,
-    Item2: TAS,
-    Item3: Easter Sunday
-  },
-  {
-    Item1: 2024-03-31,
     Item2: VIC,
     Item3: Easter Sunday
   },
