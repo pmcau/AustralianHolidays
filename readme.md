@@ -50,6 +50,11 @@ When public holidays fall on weekends, Australian states and territories have di
 - When 1st January falls on Sunday → **Both** Sunday (1st January) **and** Monday (2nd January) are public holidays
 - **Important**: This is **additional**, not substitution - both the actual 1st January date AND the Monday are public holidays
 
+**Queensland** - Additional day when on weekend (since 2012)
+
+- Same as New South Wales: when 1st January falls on Saturday or Sunday, the following Monday is **also** a public holiday
+- **Established**: Holidays Act 1983, extra public holiday from Christmas Day 2011 when Christmas Day, Boxing Day or New Year's Day falls on a weekend
+
 **All Other States**
 
 - New Year's Day is always observed on 1 January, regardless of the day of the week
@@ -720,6 +725,7 @@ var md = await Holidays.ExportToMarkdown(state);
 |                                   | 2026         | 2027         | 2028         | 2029         | 2030         |
 |-----------------------------------|--------------|--------------|--------------|--------------|--------------|
 | New Year's Day                    | `Thu 01 Jan` | `Fri 01 Jan` | `Sat 01 Jan` | `Mon 01 Jan` | `Tue 01 Jan` | 
+| New Year's Day<br>(additional)    |              |              | `Mon 03 Jan` |              |              | 
 | Australia Day                     | `Mon 26 Jan` | `Tue 26 Jan` | `Wed 26 Jan` | `Fri 26 Jan` |              | 
 | Australia Day<br>(observed)       |              |              |              |              | `Mon 28 Jan` | 
 | Good Friday                       | `Fri 03 Apr` | `Fri 26 Mar` | `Fri 14 Apr` | `Fri 30 Mar` | `Fri 19 Apr` | 

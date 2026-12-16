@@ -37,7 +37,23 @@ public static partial class Holidays
 
     static IEnumerable<(Date date, string name)> BuildQldHolidays(int year)
     {
-        yield return (new(year, January, 1), "New Year's Day");
+        var newYears = new Date(year, January, 1);
+        yield return (newYears, "New Year's Day");
+
+        // Since Christmas Day 2011 the Holidays Act 1983 adds an extra public holiday when
+        // New Year's Day falls on a weekend.
+        if (year >= 2012)
+        {
+            if (newYears.DayOfWeek == DayOfWeek.Saturday)
+            {
+                yield return (new(year, January, 3), "New Year's Day (additional)");
+            }
+
+            if (newYears.DayOfWeek == DayOfWeek.Sunday)
+            {
+                yield return (new(year, January, 2), "New Year's Day (additional)");
+            }
+        }
 
         var australiaDay = GetAustraliaDay(year);
         if (australiaDay.IsWeekday())

@@ -104,4 +104,25 @@ public class RegressionTests
             }
         }
     }
+
+    // Queensland's Holidays Act 1983 has added an extra public holiday since Christmas Day 2011 when
+    // New Year's Day falls on a weekend (https://www.qld.gov.au/recreation/travel/holidays/public
+    // lists "Saturday 1 January and Monday 3 January" for 2028). The library only did this for NSW.
+    [Test]
+    public async Task QldNewYearsDayOnWeekendAddsMonday()
+    {
+        // Saturday: 2022 and 2028 add Monday 3 January.
+        await Assert.That(new Date(2022, 1, 3).IsQldHoliday(out var name2022)).IsTrue();
+        await Assert.That(name2022).IsEqualTo("New Year's Day (additional)");
+        await Assert.That(new Date(2028, 1, 3).IsQldHoliday(out var name2028)).IsTrue();
+        await Assert.That(name2028).IsEqualTo("New Year's Day (additional)");
+
+        // Sunday: 2023 adds Monday 2 January.
+        await Assert.That(new Date(2023, 1, 2).IsQldHoliday(out var name2023)).IsTrue();
+        await Assert.That(name2023).IsEqualTo("New Year's Day (additional)");
+
+        // New Year's Day itself stays a holiday, and a weekday New Year adds nothing.
+        await Assert.That(new Date(2028, 1, 1).IsQldHoliday()).IsTrue();
+        await Assert.That(new Date(2027, 1, 4).IsQldHoliday()).IsFalse();
+    }
 }
