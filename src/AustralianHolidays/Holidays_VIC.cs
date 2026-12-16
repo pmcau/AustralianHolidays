@@ -70,7 +70,23 @@ public static partial class Holidays
 
     static IEnumerable<(Date date, string name)> BuildVicHolidays(int year)
     {
-        yield return (new(year, January, 1), "New Year's Day");
+        var newYears = new Date(year, January, 1);
+        yield return (newYears, "New Year's Day");
+
+        // Since 2008 the Public Holidays Act 1993 adds the following Monday when
+        // New Year's Day falls on a weekend.
+        if (year >= 2008)
+        {
+            if (newYears.DayOfWeek == DayOfWeek.Saturday)
+            {
+                yield return (new(year, January, 3), "New Year's Day (additional)");
+            }
+
+            if (newYears.DayOfWeek == DayOfWeek.Sunday)
+            {
+                yield return (new(year, January, 2), "New Year's Day (additional)");
+            }
+        }
 
         var australiaDay = GetAustraliaDay(year);
         if (australiaDay.IsWeekday())

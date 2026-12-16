@@ -125,4 +125,19 @@ public class RegressionTests
         await Assert.That(new Date(2028, 1, 1).IsQldHoliday()).IsTrue();
         await Assert.That(new Date(2027, 1, 4).IsQldHoliday()).IsFalse();
     }
+
+    // Victoria has added a Monday public holiday since 2008 when New Year's Day falls on a Saturday or
+    // Sunday (https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2028:
+    // "As New Year's Day falls on a Saturday, the legislation provides for an additional public holiday
+    // on the following Monday").
+    [Test]
+    public async Task VicNewYearsDayOnWeekendAddsMonday()
+    {
+        await Assert.That(new Date(2028, 1, 3).IsVicHoliday(out var name2028)).IsTrue();
+        await Assert.That(name2028).IsEqualTo("New Year's Day (additional)");
+        await Assert.That(new Date(2022, 1, 3).IsVicHoliday()).IsTrue();
+        await Assert.That(new Date(2023, 1, 2).IsVicHoliday(out var name2023)).IsTrue();
+        await Assert.That(name2023).IsEqualTo("New Year's Day (additional)");
+        await Assert.That(new Date(2027, 1, 4).IsVicHoliday()).IsFalse();
+    }
 }

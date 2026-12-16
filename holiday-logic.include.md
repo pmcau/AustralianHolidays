@@ -34,6 +34,11 @@ When public holidays fall on weekends, Australian states and territories have di
 - Same as New South Wales: when 1st January falls on Saturday or Sunday, the following Monday is **also** a public holiday
 - **Established**: Holidays Act 1983, extra public holiday from Christmas Day 2011 when Christmas Day, Boxing Day or New Year's Day falls on a weekend
 
+**Victoria** - Additional day when on weekend (since 2008)
+
+- Same as New South Wales: when 1st January falls on Saturday or Sunday, the following Monday is **also** a public holiday
+- **Established**: Public Holidays Act 1993, amended 2008 (see the [2028 Victorian public holidays](https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2028) page)
+
 **All Other States**
 
 - New Year's Day is always observed on 1 January, regardless of the day of the week
