@@ -37,17 +37,9 @@ public static partial class Holidays
 
     static IEnumerable<(Date date, string name)> BuildNswHolidays(int year)
     {
-        var newYears = new Date(year, January, 1);
-        yield return (newYears, "New Year's Day");
-
-        if (newYears.DayOfWeek == DayOfWeek.Saturday)
+        foreach (var holiday in NewYearsDayWithAdditionalMonday(year))
         {
-            yield return (new(year, January, 3), "New Year's Day (additional)");
-        }
-
-        if (newYears.DayOfWeek == DayOfWeek.Sunday)
-        {
-            yield return (new(year, January, 2), "New Year's Day (additional)");
+            yield return holiday;
         }
 
         var australiaDay = GetAustraliaDay(year);

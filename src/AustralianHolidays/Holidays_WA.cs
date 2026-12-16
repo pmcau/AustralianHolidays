@@ -36,7 +36,10 @@ public static partial class Holidays
 
     static IEnumerable<(Date date, string name)> BuildWaHolidays(int year)
     {
-        yield return (new(year, January, 1), "New Year's Day");
+        foreach (var holiday in NewYearsDayWithAdditionalMonday(year))
+        {
+            yield return holiday;
+        }
 
         var australiaDay = GetAustraliaDay(year);
         if (australiaDay.IsWeekday())

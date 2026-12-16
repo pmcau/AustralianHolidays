@@ -1,6 +1,7 @@
 |                                   | 2026         | 2027         | 2028         | 2029         | 2030         |
 |-----------------------------------|--------------|--------------|--------------|--------------|--------------|
-| New Year's Day                    | `Thu 01 Jan` | `Fri 01 Jan` | `Sat 01 Jan` | `Mon 01 Jan` | `Tue 01 Jan` | 
+| New Year's Day                    | `Thu 01 Jan` | `Fri 01 Jan` |              | `Mon 01 Jan` | `Tue 01 Jan` | 
+| New Year's Day<br>(observed)      |              |              | `Mon 03 Jan` |              |              | 
 | Australia Day                     | `Mon 26 Jan` | `Tue 26 Jan` | `Wed 26 Jan` | `Fri 26 Jan` |              | 
 | Australia Day<br>(observed)       |              |              |              |              | `Mon 28 Jan` | 
 | Eight Hours Day                   | `Mon 09 Mar` | `Mon 08 Mar` | `Mon 13 Mar` | `Mon 12 Mar` | `Mon 11 Mar` | 

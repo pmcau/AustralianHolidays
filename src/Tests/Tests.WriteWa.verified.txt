@@ -44,6 +44,7 @@
     Dec 28 Tue - Christmas (additional)
 2028
     Jan 01 Sat - New Year's Day
+    Jan 03 Mon - New Year's Day (additional)
     Jan 26 Wed - Australia Day
     Mar 06 Mon - Labour Day
     Apr 14 Fri - Good Friday

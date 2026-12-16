@@ -9,7 +9,7 @@ public static partial class Holidays
     {
         /// <summary>
         ///  Determines if the date is a public holiday in the Australian Capital Territory.
-        ///  Reference: https://www.cmtedd.act.gov.au/communication/holidays
+        ///  Reference: https://www.act.gov.au/living-in-the-act/public-holidays-school-terms-and-daylight-saving
         /// </summary>
         public bool IsActHoliday() =>
             ForAct(date.Year)
@@ -17,7 +17,7 @@ public static partial class Holidays
 
         /// <summary>
         ///  Determines if the date is a public holiday in the Australian Capital Territory.
-        ///  Reference: https://www.cmtedd.act.gov.au/communication/holidays
+        ///  Reference: https://www.act.gov.au/living-in-the-act/public-holidays-school-terms-and-daylight-saving
         /// </summary>
         /// <param name="name">The name of the holiday.</param>
         public bool IsActHoliday([NotNullWhen(true)] out string? name) =>
@@ -36,7 +36,10 @@ public static partial class Holidays
 
     static IEnumerable<(Date date, string name)> BuildActHolidays(int year)
     {
-        yield return (new(year, January, 1), "New Year's Day");
+        foreach (var holiday in NewYearsDayWithAdditionalMonday(year))
+        {
+            yield return holiday;
+        }
 
         var australiaDay = GetAustraliaDay(year);
         if (australiaDay.IsWeekday())

@@ -1191,11 +1191,6 @@
   },
   {
     "date": "2028-01-01",
-    "state": "TAS",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2028-01-01",
     "state": "VIC",
     "name": "New Year\u0027s Day"
   },
@@ -1206,7 +1201,17 @@
   },
   {
     "date": "2028-01-03",
+    "state": "ACT",
+    "name": "New Year\u0027s Day (additional)"
+  },
+  {
+    "date": "2028-01-03",
     "state": "NSW",
+    "name": "New Year\u0027s Day (additional)"
+  },
+  {
+    "date": "2028-01-03",
+    "state": "NT",
     "name": "New Year\u0027s Day (additional)"
   },
   {
@@ -1216,7 +1221,22 @@
   },
   {
     "date": "2028-01-03",
+    "state": "SA",
+    "name": "New Year\u0027s Day (additional)"
+  },
+  {
+    "date": "2028-01-03",
+    "state": "TAS",
+    "name": "New Year\u0027s Day (observed)"
+  },
+  {
+    "date": "2028-01-03",
     "state": "VIC",
+    "name": "New Year\u0027s Day (additional)"
+  },
+  {
+    "date": "2028-01-03",
+    "state": "WA",
     "name": "New Year\u0027s Day (additional)"
   },
   {

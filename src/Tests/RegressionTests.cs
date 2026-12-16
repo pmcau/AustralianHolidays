@@ -105,39 +105,99 @@ public class RegressionTests
         }
     }
 
-    // Queensland's Holidays Act 1983 has added an extra public holiday since Christmas Day 2011 when
-    // New Year's Day falls on a weekend (https://www.qld.gov.au/recreation/travel/holidays/public
-    // lists "Saturday 1 January and Monday 3 January" for 2028). The library only did this for NSW.
+    // Every state except Tasmania keeps a weekend New Year's Day and adds the following Monday. Each
+    // official 2028 list shows "Saturday 1 January and Monday 3 January" (e.g. wa.gov.au, act.gov.au,
+    // safework.sa.gov.au, qld.gov.au, business.vic.gov.au). The library used to do this for NSW only.
     [Test]
-    public async Task QldNewYearsDayOnWeekendAddsMonday()
+    [Arguments(State.ACT)]
+    [Arguments(State.NSW)]
+    [Arguments(State.NT)]
+    [Arguments(State.QLD)]
+    [Arguments(State.SA)]
+    [Arguments(State.VIC)]
+    [Arguments(State.WA)]
+    public async Task NewYearsDayOnWeekendAddsMonday(State state)
     {
-        // Saturday: 2022 and 2028 add Monday 3 January.
-        await Assert.That(new Date(2022, 1, 3).IsQldHoliday(out var name2022)).IsTrue();
-        await Assert.That(name2022).IsEqualTo("New Year's Day (additional)");
-        await Assert.That(new Date(2028, 1, 3).IsQldHoliday(out var name2028)).IsTrue();
-        await Assert.That(name2028).IsEqualTo("New Year's Day (additional)");
+        // Saturday: 2028 keeps 1 January and adds Monday 3 January.
+        await Assert.That(new Date(2028, 1, 1).IsHoliday(state, out var saturdayName)).IsTrue();
+        await Assert.That(saturdayName).IsEqualTo("New Year's Day");
+        await Assert.That(new Date(2028, 1, 3).IsHoliday(state, out var mondayName)).IsTrue();
+        await Assert.That(mondayName).IsEqualTo("New Year's Day (additional)");
 
-        // Sunday: 2023 adds Monday 2 January.
-        await Assert.That(new Date(2023, 1, 2).IsQldHoliday(out var name2023)).IsTrue();
-        await Assert.That(name2023).IsEqualTo("New Year's Day (additional)");
+        // Sunday: 2023 keeps 1 January and adds Monday 2 January.
+        await Assert.That(new Date(2023, 1, 1).IsHoliday(state)).IsTrue();
+        await Assert.That(new Date(2023, 1, 2).IsHoliday(state, out var sundayName)).IsTrue();
+        await Assert.That(sundayName).IsEqualTo("New Year's Day (additional)");
 
-        // New Year's Day itself stays a holiday, and a weekday New Year adds nothing.
-        await Assert.That(new Date(2028, 1, 1).IsQldHoliday()).IsTrue();
-        await Assert.That(new Date(2027, 1, 4).IsQldHoliday()).IsFalse();
+        // A weekday New Year's Day adds nothing.
+        await Assert.That(new Date(2027, 1, 4).IsHoliday(state)).IsFalse();
     }
 
-    // Victoria has added a Monday public holiday since 2008 when New Year's Day falls on a Saturday or
-    // Sunday (https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2028:
-    // "As New Year's Day falls on a Saturday, the legislation provides for an additional public holiday
-    // on the following Monday").
+    // Statutory Holidays Act 2000 (Tas) s 4(a): New Year's Day is 1 January "unless that day falls on a
+    // Saturday or Sunday, in which case the Monday following New Year's Day". The weekend day is not a holiday.
     [Test]
-    public async Task VicNewYearsDayOnWeekendAddsMonday()
+    public async Task TasNewYearsDayOnWeekendMovesToMonday()
     {
-        await Assert.That(new Date(2028, 1, 3).IsVicHoliday(out var name2028)).IsTrue();
-        await Assert.That(name2028).IsEqualTo("New Year's Day (additional)");
-        await Assert.That(new Date(2022, 1, 3).IsVicHoliday()).IsTrue();
-        await Assert.That(new Date(2023, 1, 2).IsVicHoliday(out var name2023)).IsTrue();
-        await Assert.That(name2023).IsEqualTo("New Year's Day (additional)");
-        await Assert.That(new Date(2027, 1, 4).IsVicHoliday()).IsFalse();
+        await Assert.That(new Date(2028, 1, 1).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2028, 1, 3).IsTasHoliday(out var saturdayName)).IsTrue();
+        await Assert.That(saturdayName).IsEqualTo("New Year's Day (observed)");
+
+        await Assert.That(new Date(2023, 1, 1).IsTasHoliday()).IsFalse();
+        await Assert.That(new Date(2023, 1, 2).IsTasHoliday(out var sundayName)).IsTrue();
+        await Assert.That(sundayName).IsEqualTo("New Year's Day (observed)");
+
+        await Assert.That(new Date(2027, 1, 1).IsTasHoliday()).IsTrue();
+    }
+
+    // Queensland moved a weekend New Year's Day to the Monday until 2010. The Holidays Amendment Act 2010
+    // made both 1 and 3 January 2011 holidays, and from Christmas 2011 the Holidays Act 1983 adds the Monday.
+    [Test]
+    public async Task QldNewYearsDayCutoverIn2011()
+    {
+        // 2005 (Saturday) and 2006 (Sunday): only the Monday.
+        await Assert.That(new Date(2005, 1, 1).IsQldHoliday()).IsFalse();
+        await Assert.That(new Date(2005, 1, 3).IsQldHoliday(out var name2005)).IsTrue();
+        await Assert.That(name2005).IsEqualTo("New Year's Day (observed)");
+        await Assert.That(new Date(2006, 1, 1).IsQldHoliday()).IsFalse();
+        await Assert.That(new Date(2006, 1, 2).IsQldHoliday(out var name2006)).IsTrue();
+        await Assert.That(name2006).IsEqualTo("New Year's Day (observed)");
+
+        // 2011 (Saturday) and 2012 (Sunday): both days.
+        await Assert.That(new Date(2011, 1, 1).IsQldHoliday()).IsTrue();
+        await Assert.That(new Date(2011, 1, 3).IsQldHoliday(out var name2011)).IsTrue();
+        await Assert.That(name2011).IsEqualTo("New Year's Day (additional)");
+        await Assert.That(new Date(2012, 1, 1).IsQldHoliday()).IsTrue();
+        await Assert.That(new Date(2012, 1, 2).IsQldHoliday(out var name2012)).IsTrue();
+        await Assert.That(name2012).IsEqualTo("New Year's Day (additional)");
+    }
+
+    // Victoria had both days before the Public Holidays Act 1993 s 6(b) provision too: Victoria Government
+    // Gazette S 233 (12 November 2004) appointed Monday 3 January 2005 and Sunday 1 January 2006, and the
+    // Act already gave Monday 2 January 2006.
+    [Test]
+    public async Task VicNewYearsDayAddsMondayBefore2008()
+    {
+        await Assert.That(new Date(2005, 1, 1).IsVicHoliday()).IsTrue();
+        await Assert.That(new Date(2005, 1, 3).IsVicHoliday()).IsTrue();
+        await Assert.That(new Date(2006, 1, 1).IsVicHoliday()).IsTrue();
+        await Assert.That(new Date(2006, 1, 2).IsVicHoliday()).IsTrue();
+    }
+
+    // A multi-state ICS event's UID used to include the states sharing that holiday, so when a state
+    // started observing it (as QLD and VIC did for 3 January 2028) the UID changed and calendar apps
+    // showed a second event. The UID now depends only on the states requested.
+    [Test]
+    public async Task MultiStateIcsUidDoesNotDependOnStatesSharingHoliday()
+    {
+        var ics = await Holidays.ExportToIcs([State.NSW, State.VIC], 2028, 1);
+
+        // Bank Holiday is NSW only, Melbourne Cup Day is VIC only, and Christmas Day is both.
+        await Assert.That(ics).Contains("UID:20280807_Bank Holiday_NSW, VIC@AustralianHolidays");
+        await Assert.That(ics).Contains("UID:20281107_Melbourne Cup Day_NSW, VIC@AustralianHolidays");
+        await Assert.That(ics).Contains("UID:20281225_Christmas Day_NSW, VIC@AustralianHolidays");
+
+        var allStates = await Holidays.ExportToIcs([], 2028, 1);
+        await Assert.That(allStates).Contains("UID:20280103_New Year's Day (additional)@AustralianHolidays");
+        await Assert.That(allStates).Contains("SUMMARY:New Year's Day (additional) (ACT, NSW, NT, QLD, SA, VIC, WA)");
     }
 }

@@ -177,6 +177,36 @@ public static partial class Holidays
         return oneJanuary;
     }
 
+    /// <summary>
+    /// New Year's Day where a weekend 1 January stays a public holiday and the following Monday is added.
+    /// </summary>
+    static IEnumerable<(Date date, string name)> NewYearsDayWithAdditionalMonday(int year)
+    {
+        var newYears = new Date(year, January, 1);
+        yield return (newYears, "New Year's Day");
+
+        if (!newYears.IsWeekday())
+        {
+            yield return (GetNewYearsHoliday(year), "New Year's Day (additional)");
+        }
+    }
+
+    /// <summary>
+    /// New Year's Day where a weekend 1 January is not a public holiday and the following Monday replaces it.
+    /// </summary>
+    static IEnumerable<(Date date, string name)> NewYearsDayWithSubstituteMonday(int year)
+    {
+        var newYears = new Date(year, January, 1);
+        if (newYears.IsWeekday())
+        {
+            yield return (newYears, "New Year's Day");
+        }
+        else
+        {
+            yield return (GetNewYearsHoliday(year), "New Year's Day (observed)");
+        }
+    }
+
     static Date GetAustraliaDay(int year) => new(year, January, 26);
 
     internal static List<int> BuildYears(int? startYear)

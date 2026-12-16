@@ -30,6 +30,7 @@
   <Holiday Date="2027-12-27" Name="Christmas (additional)" />
   <Holiday Date="2027-12-28" Name="Christmas (additional)" />
   <Holiday Date="2028-01-01" Name="New Year's Day" />
+  <Holiday Date="2028-01-03" Name="New Year's Day (additional)" />
   <Holiday Date="2028-01-26" Name="Australia Day" />
   <Holiday Date="2028-03-06" Name="Labour Day" />
   <Holiday Date="2028-04-14" Name="Good Friday" />

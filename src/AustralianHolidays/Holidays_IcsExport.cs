@@ -100,7 +100,7 @@ public static partial class Holidays
         var stateSet = states as IReadOnlySet<State> ?? states.ToHashSet();
         var forYears = ForYears(startYear, yearCount)
             .Where(_ => stateSet.Count == 0 || stateSet.Contains(_.state));
-        return ToIcsMultiState(writer, forYears, cancel);
+        return ToIcsMultiState(writer, stateSet, forYears, cancel);
     }
 
     static async Task ToIcs(TextWriter writer, State? state, IOrderedEnumerable<(Date date, string name)> forYears, Cancel cancel)
@@ -124,7 +124,18 @@ public static partial class Holidays
 
     static readonly int allStatesCount = Enum.GetValues<State>().Length;
 
-    static async Task ToIcsMultiState(TextWriter writer, IEnumerable<(Date date, State state, string name)> forYears, Cancel cancel)
+    static string GetIcsUidSuffix(IReadOnlySet<State> requestedStates)
+    {
+        if (requestedStates.Count == 0 ||
+            requestedStates.Count == allStatesCount)
+        {
+            return "";
+        }
+
+        return $"_{string.Join(", ", requestedStates.Order())}";
+    }
+
+    static async Task ToIcsMultiState(TextWriter writer, IReadOnlySet<State> requestedStates, IEnumerable<(Date date, State state, string name)> forYears, Cancel cancel)
     {
         writer.NewLine = "\r\n";
         await writer.WriteLineAsync("BEGIN:VCALENDAR", cancel);
@@ -139,24 +150,26 @@ public static partial class Holidays
                 _.Key.name,
                 states: _.Select(_ => _.state).ToList()));
 
+        // The UID is keyed on the states requested, not the states sharing each holiday, so an event keeps
+        // its UID (and calendar apps update it in place) when a state starts or stops observing it.
+        var uidSuffix = GetIcsUidSuffix(requestedStates);
+
         foreach (var (date, name, states) in grouped)
         {
             string summary;
-            string uid;
 
             if (states.Count == allStatesCount)
             {
                 // All states have this holiday - no suffix needed
                 summary = name;
-                uid = $"{date:yyyyMMdd}_{name}@AustralianHolidays";
             }
             else
             {
                 // Merge states into single entry with combined suffix
-                var stateList = string.Join(", ", states);
-                summary = $"{name} ({stateList})";
-                uid = $"{date:yyyyMMdd}_{name}_{stateList}@AustralianHolidays";
+                summary = $"{name} ({string.Join(", ", states)})";
             }
+
+            var uid = $"{date:yyyyMMdd}_{name}{uidSuffix}@AustralianHolidays";
 
             await writer.WriteLineAsync("BEGIN:VEVENT", cancel);
             await writer.WriteLineAsync($"SUMMARY:{summary}", cancel);

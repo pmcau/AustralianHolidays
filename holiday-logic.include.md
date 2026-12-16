@@ -5,7 +5,7 @@
 
 ## Official sources
 
- * [Australian Capital Territory](https://www.cmtedd.act.gov.au/communication/holidays)
+ * [Australian Capital Territory](https://www.act.gov.au/living-in-the-act/public-holidays-school-terms-and-daylight-saving)
  * [New South Wales](https://www.nsw.gov.au/about-nsw/public-holidays)
  * [Northern Territory](https://nt.gov.au/nt-public-holidays)
  * [Queensland](https://www.qld.gov.au/recreation/travel/holidays/public)
@@ -22,27 +22,22 @@ When public holidays fall on weekends, Australian states and territories have di
 
 ### New Year's Day (1st January)
 
-**New South Wales** - Additional day when on weekend
+**All States and Territories except Tasmania** (NSW, VIC, QLD, WA, SA, NT, ACT) - Additional day when on weekend
 
 - When 1st January falls on a weekday → observed on 1st January
 - When 1st January falls on Saturday → **Both** Saturday (1st January) **and** Monday (3rd January) are public holidays
 - When 1st January falls on Sunday → **Both** Sunday (1st January) **and** Monday (2nd January) are public holidays
+- The Monday is labeled "New Year's Day (additional)"
 - **Important**: This is **additional**, not substitution - both the actual 1st January date AND the Monday are public holidays
+- **Queensland**: before 2011 the Monday replaced the weekend day (as in Tasmania). The Holidays Amendment Act 2010 kept both 1st and 3rd January 2011, and the Holidays Act 1983 has added the Monday since Christmas Day 2011
+- **Victoria**: Public Holidays Act 1993, s 6(b). Before that provision both days were appointed by gazette (1st and 3rd January 2005, 1st and 2nd January 2006)
 
-**Queensland** - Additional day when on weekend (since 2012)
+**Tasmania** - Substitution (Monday replaces weekend day)
 
-- Same as New South Wales: when 1st January falls on Saturday or Sunday, the following Monday is **also** a public holiday
-- **Established**: Holidays Act 1983, extra public holiday from Christmas Day 2011 when Christmas Day, Boxing Day or New Year's Day falls on a weekend
-
-**Victoria** - Additional day when on weekend (since 2008)
-
-- Same as New South Wales: when 1st January falls on Saturday or Sunday, the following Monday is **also** a public holiday
-- **Established**: Public Holidays Act 1993, amended 2008 (see the [2028 Victorian public holidays](https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2028) page)
-
-**All Other States**
-
-- New Year's Day is always observed on 1 January, regardless of the day of the week
-- No substitute holidays are provided when it falls on a weekend
+- When 1st January falls on a weekday → observed on 1st January
+- When 1st January falls on Saturday → **Only** Monday (3rd January) is a public holiday, labeled "New Year's Day (observed)"
+- When 1st January falls on Sunday → **Only** Monday (2nd January) is a public holiday, labeled "New Year's Day (observed)"
+- **Established**: Statutory Holidays Act 2000, s 4(a)
 
 
 ### Australia Day (26th January)

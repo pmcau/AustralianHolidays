@@ -37,7 +37,12 @@ public static partial class Holidays
 
     static IEnumerable<(Date date, string name)> BuildTasHolidays(int year)
     {
-        yield return (new(year, January, 1), "New Year's Day");
+        // Statutory Holidays Act 2000 s 4(a): a weekend New Year's Day moves to the following Monday,
+        // and the weekend day is not a public holiday.
+        foreach (var holiday in NewYearsDayWithSubstituteMonday(year))
+        {
+            yield return holiday;
+        }
 
         var australiaDay = GetAustraliaDay(year);
         if (australiaDay.IsWeekday())

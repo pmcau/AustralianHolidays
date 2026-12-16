@@ -45,7 +45,7 @@
 2027 Dec 26 Sun Boxing Day
 2027 Dec 27 Mon Christmas (additional)
 2027 Dec 28 Tue Christmas (additional)
-2028 Jan 01 Sat New Year's Day
+2028 Jan 03 Mon New Year's Day (observed)
 2028 Jan 26 Wed Australia Day
 2028 Mar 13 Mon Eight Hours Day
 2028 Apr 14 Fri Good Friday
@@ -102,7 +102,7 @@
 2032 Dec 26 Sun Boxing Day
 2032 Dec 27 Mon Christmas (additional)
 2032 Dec 28 Tue Christmas (additional)
-2033 Jan 01 Sat New Year's Day
+2033 Jan 03 Mon New Year's Day (observed)
 2033 Jan 26 Wed Australia Day
 2033 Mar 14 Mon Eight Hours Day
 2033 Apr 15 Fri Good Friday
@@ -114,7 +114,7 @@
 2033 Dec 25 Sun Christmas Day
 2033 Dec 26 Mon Boxing Day
 2033 Dec 27 Tue Christmas (additional)
-2034 Jan 01 Sun New Year's Day
+2034 Jan 02 Mon New Year's Day (observed)
 2034 Jan 26 Thu Australia Day
 2034 Mar 13 Mon Eight Hours Day
 2034 Apr 07 Fri Good Friday

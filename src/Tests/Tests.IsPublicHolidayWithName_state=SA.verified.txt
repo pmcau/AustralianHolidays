@@ -57,6 +57,7 @@
 2027 Dec 27 Mon Proclamation Day (additional)
 2027 Dec 31 Fri New Year's Eve (partial day)
 2028 Jan 01 Sat New Year's Day
+2028 Jan 03 Mon New Year's Day (additional)
 2028 Jan 26 Wed Australia Day
 2028 Mar 13 Mon Adelaide Cup Day
 2028 Apr 14 Fri Good Friday
@@ -128,6 +129,7 @@
 2032 Dec 27 Mon Proclamation Day (additional)
 2032 Dec 31 Fri New Year's Eve (partial day)
 2033 Jan 01 Sat New Year's Day
+2033 Jan 03 Mon New Year's Day (additional)
 2033 Jan 26 Wed Australia Day
 2033 Mar 14 Mon Adelaide Cup Day
 2033 Apr 15 Fri Good Friday
@@ -142,6 +144,7 @@
 2033 Dec 26 Mon Proclamation and Boxing Day
 2033 Dec 31 Sat New Year's Eve (partial day)
 2034 Jan 01 Sun New Year's Day
+2034 Jan 02 Mon New Year's Day (additional)
 2034 Jan 26 Thu Australia Day
 2034 Mar 13 Mon Adelaide Cup Day
 2034 Apr 07 Fri Good Friday
