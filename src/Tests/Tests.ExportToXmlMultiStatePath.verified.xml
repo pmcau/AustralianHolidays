@@ -61,6 +61,7 @@
   <Holiday Date="2028-01-01" State="NSW" Name="New Year's Day" />
   <Holiday Date="2028-01-01" State="VIC" Name="New Year's Day" />
   <Holiday Date="2028-01-03" State="NSW" Name="New Year's Day (additional)" />
+  <Holiday Date="2028-01-03" State="VIC" Name="New Year's Day (additional)" />
   <Holiday Date="2028-01-26" State="NSW" Name="Australia Day" />
   <Holiday Date="2028-01-26" State="VIC" Name="Australia Day" />
   <Holiday Date="2028-03-13" State="VIC" Name="Labour Day" />

@@ -63,6 +63,7 @@
 | 2028-01-01 | NSW | New Year's Day |
 | 2028-01-01 | VIC | New Year's Day |
 | 2028-01-03 | NSW | New Year's Day (additional) |
+| 2028-01-03 | VIC | New Year's Day (additional) |
 | 2028-01-26 | NSW | Australia Day |
 | 2028-01-26 | VIC | Australia Day |
 | 2028-03-13 | VIC | Labour Day |
