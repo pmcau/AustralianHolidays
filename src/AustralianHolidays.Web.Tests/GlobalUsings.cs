@@ -12,3 +12,4 @@ global using Microsoft.Extensions.Logging;
 global using Microsoft.Extensions.Time.Testing;
 global using Microsoft.Playwright;
 global using TUnit.Assertions.Enums;
+global using VerifyTests.AngleSharp;

@@ -20,6 +20,7 @@
     <PackageReference Include="Microsoft.AspNetCore.TestHost" />
     <PackageReference Include="Microsoft.Playwright" />
     <PackageReference Include="ProjectFiles" />
+    <PackageReference Include="Verify.AngleSharp" />
     <PackageReference Include="Verify.Bunit" />
     <PackageReference Include="TUnit" />
     <PackageReference Include="Verify.TUnit" />
