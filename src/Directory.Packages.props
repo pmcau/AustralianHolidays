@@ -19,7 +19,7 @@
     <PackageVersion Include="Verify.OpenXml" Version="2.2.3" />
     <PackageVersion Include="AngleSharp" Version="1.11.3" />
     <PackageVersion Include="bunit" Version="2.15.2" />
-    <PackageVersion Include="Verify.AngleSharp" Version="5.1.2" />
+    <PackageVersion Include="Verify.AngleSharp" Version="6.0.0" />
     <PackageVersion Include="Verify.Bunit" Version="14.1.0" />
     <PackageVersion Include="Markdig.Signed" Version="1.8.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.1" />
