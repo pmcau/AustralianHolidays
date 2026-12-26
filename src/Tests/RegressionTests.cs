@@ -239,14 +239,14 @@ public class RegressionTests
         await Assert.That(new Date(2028, 12, 27).IsSaHoliday()).IsFalse();
     }
 
-    // The Public and Bank Holiday Amendment Act 2026 (WA) changes five holidays from 2028. Each list is the whole year
+    // The Public and Bank Holidays Amendment Act 2026 (WA) changes five holidays from 2028. Each list is the whole year
     // on https://www.wa.gov.au/service/employment/workplace-arrangements/public-holidays-western-australia
     [Test]
     public async Task WaHolidaysChangeIn2028()
     {
         await Assert.That(Dates(2027)).IsEqualTo("0101 0126 0301 0326 0328 0329 0425 0426 0607 0927 1225 1226 1227 1228");
         await Assert.That(Dates(2028)).IsEqualTo("0101 0103 0126 0313 0414 0415 0416 0417 0425 0612 0925 1113 1225 1226");
-        // A State general election moves Labour Day to the third Monday in March 2029.
+        // Polling on Saturday 10 March moves Labour Day from Monday 12 March to Monday 19 March 2029.
         await Assert.That(Dates(2029)).IsEqualTo("0101 0126 0319 0330 0331 0401 0402 0425 0611 0924 1112 1225 1226");
 
         await Assert.That(new Date(2028, 3, 13).IsWaHoliday(out var march)).IsTrue();
@@ -260,6 +260,29 @@ public class RegressionTests
 
         static string Dates(int year) =>
             string.Join(' ', Holidays.ForWa(year).Keys.Order().Select(_ => _.ToString("MMdd", CultureInfo.InvariantCulture)));
+    }
+
+    // Public and Bank Holidays Amendment Act 2026 (WA) s 5(1): the third Monday in March only when the second comes straight
+    // after polling day, the second Saturday in March of every fourth year.
+    [Test]
+    [Arguments(2030, 11)] // no election
+    [Arguments(2033, 21)] // polling on the 12th, and the second Monday is the 14th
+    [Arguments(2037, 9)] // the second Monday is before polling on the 14th
+    [Arguments(2049, 8)] // the second Monday is before polling on the 13th
+    public async Task WaLabourDayMovesOnlyWhenItFollowsPollingDay(int year, int day)
+    {
+        var labourDay = Holidays.ForWa(year).Single(_ => _.Value == "Labour Day").Key;
+        await Assert.That(labourDay).IsEqualTo(new Date(year, 3, day));
+    }
+
+    // Show Day is the first Monday of the September/October school holidays. 23 September 2030 is a Monday, but Term 3 runs to
+    // Friday 27 September: https://www.education.wa.edu.au/future-term-dates
+    [Test]
+    public async Task WaShowDayFollowsTermThree()
+    {
+        await Assert.That(new Date(2030, 9, 23).IsWaHoliday()).IsFalse();
+        await Assert.That(new Date(2030, 9, 30).IsWaHoliday(out var name)).IsTrue();
+        await Assert.That(name).IsEqualTo("Show Day (Subject to proclamation)");
     }
 
     // Queensland moved a weekend New Year's Day to the Monday until 2010. The Holidays Amendment Act 2010

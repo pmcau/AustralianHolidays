@@ -163,12 +163,12 @@ ANZAC Day is always observed on 25th April, regardless of the day of the week. N
 
 ### Western Australia, changes from 2028
 
-The Public and Bank Holiday Amendment Act 2026 [changes these from 2028](https://www.wa.gov.au/government/announcements/changes-was-public-holidays-commence-2028). The other holidays stay as they are.
+The [Public and Bank Holidays Amendment Act 2026](https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49945.pdf/$FILE/Public%20and%20Bank%20Holidays%20Amendment%20Act%202026%20-%20%5B00-00-00%5D.pdf) changes these from 2028. The other holidays stay as they are.
 
-- **Labour Day**: moves from the first Monday in March to the second, or to the third in a year with a State general election (2029, then every fourth year)
+- **Labour Day**: moves from the first Monday in March to the second. It is the third when the second comes straight after polling day in a State general election, as in 2029 and 2033
 - **Easter Saturday**: becomes a public holiday. It is not one before 2028
 - **King's Birthday**: moves from late September to the second Monday in June
-- **Show Day**: a new holiday, for the first Monday of the September/October school holidays. It is proclaimed each year, so it is labeled "Show Day (Subject to proclamation)"
+- **Show Day**: a new holiday, for the first Monday of the September/October school holidays. It is proclaimed each year, so it is labeled "Show Day (Subject to proclamation)". Years without published term dates use the first Monday from 23 September
 - **Western Australia Day**: moves from the first Monday in June to the second Monday in November<!-- endInclude -->
 
 
@@ -861,7 +861,7 @@ var md = await Holidays.ExportToMarkdown(state);
 | Anzac Day                         | `Sat 25 Apr` | `Sun 25 Apr` | `Tue 25 Apr` | `Wed 25 Apr` | `Thu 25 Apr` | 
 | Anzac Day<br>(additional)         | `Mon 27 Apr` | `Mon 26 Apr` |              |              |              | 
 | Western Australia Day             | `Mon 01 Jun` | `Mon 07 Jun` | `Mon 13 Nov` | `Mon 12 Nov` | `Mon 11 Nov` | 
-| Show Day<br>(Subject to proclamation) |              |              | `Mon 25 Sep` | `Mon 24 Sep` | `Mon 23 Sep` | 
+| Show Day<br>(Subject to proclamation) |              |              | `Mon 25 Sep` | `Mon 24 Sep` | `Mon 30 Sep` | 
 | King's Birthday                   | `Mon 28 Sep` | `Mon 27 Sep` | `Mon 12 Jun` | `Mon 11 Jun` | `Mon 10 Jun` | 
 | Christmas Day                     | `Fri 25 Dec` | `Sat 25 Dec` | `Mon 25 Dec` | `Tue 25 Dec` | `Wed 25 Dec` | 
 | Boxing Day                        | `Sat 26 Dec` | `Sun 26 Dec` | `Tue 26 Dec` | `Wed 26 Dec` | `Thu 26 Dec` | 

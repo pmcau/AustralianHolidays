@@ -12,7 +12,7 @@
 | Anzac Day                         | `Sat 25 Apr` | `Sun 25 Apr` | `Tue 25 Apr` | `Wed 25 Apr` | `Thu 25 Apr` | 
 | Anzac Day<br>(additional)         | `Mon 27 Apr` | `Mon 26 Apr` |              |              |              | 
 | Western Australia Day             | `Mon 01 Jun` | `Mon 07 Jun` | `Mon 13 Nov` | `Mon 12 Nov` | `Mon 11 Nov` | 
-| Show Day<br>(Subject to proclamation) |              |              | `Mon 25 Sep` | `Mon 24 Sep` | `Mon 23 Sep` | 
+| Show Day<br>(Subject to proclamation) |              |              | `Mon 25 Sep` | `Mon 24 Sep` | `Mon 30 Sep` | 
 | King's Birthday                   | `Mon 28 Sep` | `Mon 27 Sep` | `Mon 12 Jun` | `Mon 11 Jun` | `Mon 10 Jun` | 
 | Christmas Day                     | `Fri 25 Dec` | `Sat 25 Dec` | `Mon 25 Dec` | `Tue 25 Dec` | `Wed 25 Dec` | 
 | Boxing Day                        | `Sat 26 Dec` | `Sun 26 Dec` | `Tue 26 Dec` | `Wed 26 Dec` | `Thu 26 Dec` | 
