@@ -23,12 +23,12 @@
 2027
   Terms
     Term 1: Mon 01 Feb 2027 - Fri 09 Apr 2027
-    Term 2: Mon 26 Apr 2027 - Fri 02 Jul 2027
+    Term 2: Tue 27 Apr 2027 - Fri 02 Jul 2027
     Term 3: Mon 19 Jul 2027 - Fri 24 Sep 2027
     Term 4: Mon 11 Oct 2027 - Thu 16 Dec 2027
   Holidays
     Summer: Fri 18 Dec 2026 - Sun 31 Jan 2027
-    Autumn: Sat 10 Apr 2027 - Sun 25 Apr 2027
+    Autumn: Sat 10 Apr 2027 - Mon 26 Apr 2027
     Winter: Sat 03 Jul 2027 - Sun 18 Jul 2027
     Spring: Sat 25 Sep 2027 - Sun 10 Oct 2027
 2028
@@ -53,3 +53,14 @@
     Autumn: Fri 30 Mar 2029 - Sun 15 Apr 2029
     Winter: Sat 30 Jun 2029 - Sun 15 Jul 2029
     Spring: Sat 22 Sep 2029 - Sun 07 Oct 2029
+2030
+  Terms
+    Term 1: Mon 04 Feb 2030 - Fri 12 Apr 2030
+    Term 2: Mon 29 Apr 2030 - Fri 05 Jul 2030
+    Term 3: Mon 22 Jul 2030 - Fri 27 Sep 2030
+    Term 4: Mon 14 Oct 2030 - Thu 19 Dec 2030
+  Holidays
+    Summer: Thu 20 Dec 2029 - Sun 03 Feb 2030
+    Autumn: Sat 13 Apr 2030 - Sun 28 Apr 2030
+    Winter: Sat 06 Jul 2030 - Sun 21 Jul 2030
+    Spring: Sat 28 Sep 2030 - Sun 13 Oct 2030

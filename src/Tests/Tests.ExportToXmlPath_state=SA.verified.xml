@@ -28,7 +28,8 @@
   <Holiday Date="2027-12-24" Name="Christmas Eve (partial day)" />
   <Holiday Date="2027-12-25" Name="Christmas Day" />
   <Holiday Date="2027-12-26" Name="Proclamation Day" />
-  <Holiday Date="2027-12-27" Name="Proclamation Day (additional)" />
+  <Holiday Date="2027-12-27" Name="Christmas (additional)" />
+  <Holiday Date="2027-12-28" Name="Proclamation Day (additional)" />
   <Holiday Date="2027-12-31" Name="New Year's Eve (partial day)" />
   <Holiday Date="2028-01-01" Name="New Year's Day" />
   <Holiday Date="2028-01-03" Name="New Year's Day (additional)" />

@@ -34,8 +34,51 @@ public static partial class Holidays
                 BuildWaHolidays(year)
                     .ToHolidayDictionary());
 
+    /// <summary>
+    /// The first Monday in March until 2027, then "the 2nd Monday in March or, when that day falls on the next Monday following
+    /// a 2nd Saturday in March that is a date fixed for polling under the Electoral Act 1907 section 71(5)(a), the 3rd Monday in
+    /// March" (Public and Bank Holidays Amendment Act 2026 s 5(1)).
+    /// Reference: https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49945.pdf/$FILE/Public%20and%20Bank%20Holidays%20Amendment%20Act%202026%20-%20%5B00-00-00%5D.pdf
+    /// Polling is every four years: https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/Fixed-election-date-made-law-20111103
+    /// </summary>
+    static Date GetWaLabourDay(int year)
+    {
+        if (year < 2028)
+        {
+            return Extensions.GetFirstMonday(March, year);
+        }
+
+        // Polling is every fourth year (2029, 2033). The second Monday comes straight after the second Saturday only when it is
+        // the 10th or later. In 2037 it is the 9th, before polling on the 14th, so Labour Day stays there.
+        var secondMonday = Extensions.GetSecondMonday(March, year);
+        var isElectionYear = year % 4 == 1;
+        return isElectionYear && secondMonday.Day >= 10 ? secondMonday.AddDays(7) : secondMonday;
+    }
+
+    /// <summary>
+    /// Proclaimed each year, to coincide with the first Monday of the September/October school holidays.
+    /// Reference: https://www.wa.gov.au/government/announcements/changes-was-public-holidays-commence-2028
+    /// </summary>
+    static Date GetWaShowDay(int year)
+    {
+        if (SchoolHolidays.CoveredYears(WA).Contains(year))
+        {
+            var (_, _, termThreeEnd) = SchoolHolidays.GetTerms(WA, year)[2];
+            return Extensions.GetFirstMondayFrom(termThreeEnd.AddDays(1));
+        }
+
+        // Right for most years, but a week early in one like 2030, when Term 3 ends on 27 September.
+        return Extensions.GetFirstMondayFrom(new(year, September, 23));
+    }
+
     static IEnumerable<(Date date, string name)> BuildWaHolidays(int year)
     {
+        // From 2028 the Public and Bank Holidays Amendment Act 2026 s 5 moves Labour Day, the King's Birthday and Western
+        // Australia Day, and adds Easter Saturday and Show Day. Until then Easter Saturday is not a public holiday: it is not in
+        // the Second Schedule of the Public and Bank Holidays Act 1972.
+        // Reference: https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49945.pdf/$FILE/Public%20and%20Bank%20Holidays%20Amendment%20Act%202026%20-%20%5B00-00-00%5D.pdf
+        var isAmended = year >= 2028;
+
         foreach (var holiday in NewYearsDayWithAdditionalMonday(year))
         {
             yield return holiday;
@@ -58,11 +101,15 @@ public static partial class Holidays
             }
         }
 
-        yield return (Extensions.GetFirstMonday(March, year), "Labour Day");
+        yield return (GetWaLabourDay(year), "Labour Day");
 
         var (easterFriday, easterSaturday, easterSunday, easterMonday) = EasterCalculator.ForYear(year);
         yield return (easterFriday, "Good Friday");
-        yield return (easterSaturday, "Easter Saturday");
+        if (isAmended)
+        {
+            yield return (easterSaturday, "Easter Saturday");
+        }
+
         yield return (easterSunday, "Easter Sunday");
         yield return (easterMonday, "Easter Monday");
 
@@ -78,9 +125,17 @@ public static partial class Holidays
             yield return (new(year, April, 26), "Anzac Day (additional)");
         }
 
-        yield return (Extensions.GetFirstMonday(June, year), "Western Australia Day");
+        var westernAustraliaDay = isAmended
+            ? Extensions.GetSecondMonday(November, year)
+            : Extensions.GetFirstMonday(June, year);
+        yield return (westernAustraliaDay, "Western Australia Day");
 
         yield return MonarchBirthdayCalculator.GetMonarchBirthdayWa(year);
+
+        if (isAmended)
+        {
+            yield return (GetWaShowDay(year), "Show Day (Subject to proclamation)");
+        }
 
         foreach (var date in ChristmasCalculator.Get(year))
         {

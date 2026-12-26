@@ -79,7 +79,7 @@
   <Holiday Start="2027-04-10" End="2027-04-28" State="NSW" Name="Autumn" />
   <Holiday Start="2027-04-10" End="2027-04-25" State="SA" Name="Autumn" />
   <Holiday Start="2027-04-10" End="2027-04-25" State="TAS" Name="Autumn" />
-  <Holiday Start="2027-04-10" End="2027-04-25" State="WA" Name="Autumn" />
+  <Holiday Start="2027-04-10" End="2027-04-26" State="WA" Name="Autumn" />
   <Holiday Start="2027-06-19" End="2027-07-12" State="NT" Name="Winter" />
   <Holiday Start="2027-06-26" End="2027-07-11" State="QLD" Name="Winter" />
   <Holiday Start="2027-06-26" End="2027-07-11" State="VIC" Name="Winter" />

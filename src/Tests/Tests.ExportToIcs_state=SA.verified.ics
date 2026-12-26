@@ -169,10 +169,16 @@ DTSTART;VALUE=DATE:20271226
 DTEND;VALUE=DATE:20271227
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Proclamation Day (additional)
-UID:20271227_Proclamation Day (additional)_SA@AustralianHolidays
+SUMMARY:Christmas (additional)
+UID:20271227_Christmas (additional)_SA@AustralianHolidays
 DTSTART;VALUE=DATE:20271227
 DTEND;VALUE=DATE:20271228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Proclamation Day (additional)
+UID:20271228_Proclamation Day (additional)_SA@AustralianHolidays
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Year's Eve (partial day)

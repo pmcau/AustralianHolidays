@@ -76,10 +76,18 @@ public static partial class Holidays
         yield return (ChristmasCalculator.ChristmasEve(year), "Christmas Eve (partial day)");
         yield return (ChristmasCalculator.ChristmasDay(year), "Christmas Day");
 
+        // Public Holidays Act 2023 s 3(2): a weekend Christmas Day adds the following Monday. s 3(3): 26 December adds the
+        // Monday after a Saturday, and the Tuesday after a Sunday or a Monday. The Holidays Act 1910 s 3, which it replaced
+        // on 1 January 2024, gave the same Mondays and Tuesdays.
+        // Reference: https://www.legislation.sa.gov.au/__legislation/lz/c/a/public%20holidays%20act%202023/current/2023.39.auth.pdf
         var proclamationDay = new Date(year, December, 26);
         if (proclamationDay.IsWeekday())
         {
             yield return (proclamationDay, "Proclamation and Boxing Day");
+            if (proclamationDay.DayOfWeek == DayOfWeek.Monday)
+            {
+                yield return (proclamationDay.AddDays(1), "Proclamation Day (additional)");
+            }
         }
         else if (proclamationDay.DayOfWeek == DayOfWeek.Saturday)
         {
@@ -88,8 +96,10 @@ public static partial class Holidays
         }
         else if (proclamationDay.DayOfWeek == DayOfWeek.Sunday)
         {
+            // Christmas Day was the Saturday, so it adds the Monday, and Proclamation Day adds the Tuesday.
             yield return (proclamationDay, "Proclamation Day");
-            yield return (proclamationDay.AddDays(1), "Proclamation Day (additional)");
+            yield return (proclamationDay.AddDays(1), "Christmas (additional)");
+            yield return (proclamationDay.AddDays(2), "Proclamation Day (additional)");
         }
 
         yield return (new(year, December, 31), "New Year's Eve (partial day)");
