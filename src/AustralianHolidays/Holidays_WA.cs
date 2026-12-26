@@ -39,7 +39,9 @@ public static partial class Holidays
     /// a 2nd Saturday in March that is a date fixed for polling under the Electoral Act 1907 section 71(5)(a), the 3rd Monday in
     /// March" (Public and Bank Holidays Amendment Act 2026 s 5(1)).
     /// Reference: https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49945.pdf/$FILE/Public%20and%20Bank%20Holidays%20Amendment%20Act%202026%20-%20%5B00-00-00%5D.pdf
-    /// Polling is every four years: https://www.wa.gov.au/government/media-statements/Barnett%20Liberal%20National%20Government/Fixed-election-date-made-law-20111103
+    /// Polling is every four years: Legislative Council seats are vacated 4 years from the 22 May after an election
+    /// (Constitution Acts Amendment Act 1899 s 8(2)), and an early Legislative Assembly election does not change that.
+    /// Reference: https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a242.html
     /// </summary>
     static Date GetWaLabourDay(int year)
     {
@@ -52,7 +54,12 @@ public static partial class Holidays
         // the 10th or later. In 2037 it is the 9th, before polling on the 14th, so Labour Day stays there.
         var secondMonday = Extensions.GetSecondMonday(March, year);
         var isElectionYear = year % 4 == 1;
-        return isElectionYear && secondMonday.Day >= 10 ? secondMonday.AddDays(7) : secondMonday;
+        if (isElectionYear && secondMonday.Day >= 10)
+        {
+            return secondMonday.AddDays(7);
+        }
+
+        return secondMonday;
     }
 
     /// <summary>
