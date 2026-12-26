@@ -16,6 +16,12 @@
         return firstDay.AddDays(daysUntilMonday + 7);
     }
 
+    /// <summary>
+    /// The first Monday on or after a date.
+    /// </summary>
+    public static Date GetFirstMondayFrom(Date date) =>
+        date.AddDays((8 - (int)date.DayOfWeek) % 7);
+
     public static Date GetFirstTuesday(int month, int year)
     {
         var firstDay = new Date(year, month, 1);

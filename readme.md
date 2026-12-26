@@ -153,11 +153,23 @@ ANZAC Day is always observed on 25th April, regardless of the day of the week. N
 
 - 25th December is always "Christmas Day"
 - 26th December is called "Proclamation Day" (instead of Boxing Day)
-- Substitution rules:
-  - If 26th December is a weekday → "Proclamation and Boxing Day"
+- Additional days:
+  - If 26th December is Tuesday to Friday → "Proclamation and Boxing Day" only
+  - If 26th December is Monday → "Proclamation and Boxing Day" + Tuesday 27th December "Proclamation Day (additional)"
   - If 26th December is Saturday → "Proclamation Day" + Monday 28th December "Proclamation Day (additional)"
-  - If 26th December is Sunday → "Proclamation Day" + Monday 27th December "Proclamation Day (additional)"
-- Note: Only one additional day even when Christmas is also on weekend<!-- endInclude -->
+  - If 26th December is Sunday → "Proclamation Day" + Monday 27th December "Christmas (additional)" + Tuesday 28th December "Proclamation Day (additional)"
+- **Established**: Public Holidays Act 2023, s 3(2) and (3). The Holidays Act 1910, which it replaced, gave the same weekdays
+
+
+### Western Australia, changes from 2028
+
+The Public and Bank Holiday Amendment Act 2026 [changes these from 2028](https://www.wa.gov.au/government/announcements/changes-was-public-holidays-commence-2028). The other holidays stay as they are.
+
+- **Labour Day**: moves from the first Monday in March to the second, or to the third in a year with a State general election (2029, then every fourth year)
+- **Easter Saturday**: becomes a public holiday. It is not one before 2028
+- **King's Birthday**: moves from late September to the second Monday in June
+- **Show Day**: a new holiday, for the first Monday of the September/October school holidays. It is proclaimed each year, so it is labeled "Show Day (Subject to proclamation)"
+- **Western Australia Day**: moves from the first Monday in June to the second Monday in November<!-- endInclude -->
 
 
 ## Usage
@@ -779,7 +791,8 @@ var md = await Holidays.ExportToMarkdown(state);
 | Christmas Day                     | `Fri 25 Dec` | `Sat 25 Dec` | `Mon 25 Dec` | `Tue 25 Dec` | `Wed 25 Dec` | 
 | Proclamation Day                  | `Sat 26 Dec` | `Sun 26 Dec` |              |              |              | 
 | Proclamation and Boxing Day       |              |              | `Tue 26 Dec` | `Wed 26 Dec` | `Thu 26 Dec` | 
-| Proclamation Day<br>(additional)  | `Mon 28 Dec` | `Mon 27 Dec` |              |              |              | 
+| Christmas<br>(additional)         |              | `Mon 27 Dec` |              |              |              | 
+| Proclamation Day<br>(additional)  | `Mon 28 Dec` | `Tue 28 Dec` |              |              |              | 
 | New Year's Eve<br>(partial day)   | `Thu 31 Dec` | `Fri 31 Dec` | `Sun 31 Dec` | `Mon 31 Dec` | `Tue 31 Dec` | 
 <!-- endInclude -->
 
@@ -840,15 +853,16 @@ var md = await Holidays.ExportToMarkdown(state);
 | New Year's Day<br>(additional)    |              |              | `Mon 03 Jan` |              |              | 
 | Australia Day                     | `Mon 26 Jan` | `Tue 26 Jan` | `Wed 26 Jan` | `Fri 26 Jan` |              | 
 | Australia Day<br>(observed)       |              |              |              |              | `Mon 28 Jan` | 
-| Labour Day                        | `Mon 02 Mar` | `Mon 01 Mar` | `Mon 06 Mar` | `Mon 05 Mar` | `Mon 04 Mar` | 
+| Labour Day                        | `Mon 02 Mar` | `Mon 01 Mar` | `Mon 13 Mar` | `Mon 19 Mar` | `Mon 11 Mar` | 
 | Good Friday                       | `Fri 03 Apr` | `Fri 26 Mar` | `Fri 14 Apr` | `Fri 30 Mar` | `Fri 19 Apr` | 
-| Easter Saturday                   | `Sat 04 Apr` | `Sat 27 Mar` | `Sat 15 Apr` | `Sat 31 Mar` | `Sat 20 Apr` | 
 | Easter Sunday                     | `Sun 05 Apr` | `Sun 28 Mar` | `Sun 16 Apr` | `Sun 01 Apr` | `Sun 21 Apr` | 
 | Easter Monday                     | `Mon 06 Apr` | `Mon 29 Mar` | `Mon 17 Apr` | `Mon 02 Apr` | `Mon 22 Apr` | 
+| Easter Saturday                   |              |              | `Sat 15 Apr` | `Sat 31 Mar` | `Sat 20 Apr` | 
 | Anzac Day                         | `Sat 25 Apr` | `Sun 25 Apr` | `Tue 25 Apr` | `Wed 25 Apr` | `Thu 25 Apr` | 
 | Anzac Day<br>(additional)         | `Mon 27 Apr` | `Mon 26 Apr` |              |              |              | 
-| Western Australia Day             | `Mon 01 Jun` | `Mon 07 Jun` | `Mon 05 Jun` | `Mon 04 Jun` | `Mon 03 Jun` | 
-| King's Birthday                   | `Mon 28 Sep` | `Mon 27 Sep` | `Mon 25 Sep` | `Mon 24 Sep` | `Mon 23 Sep` | 
+| Western Australia Day             | `Mon 01 Jun` | `Mon 07 Jun` | `Mon 13 Nov` | `Mon 12 Nov` | `Mon 11 Nov` | 
+| Show Day<br>(Subject to proclamation) |              |              | `Mon 25 Sep` | `Mon 24 Sep` | `Mon 23 Sep` | 
+| King's Birthday                   | `Mon 28 Sep` | `Mon 27 Sep` | `Mon 12 Jun` | `Mon 11 Jun` | `Mon 10 Jun` | 
 | Christmas Day                     | `Fri 25 Dec` | `Sat 25 Dec` | `Mon 25 Dec` | `Tue 25 Dec` | `Wed 25 Dec` | 
 | Boxing Day                        | `Sat 26 Dec` | `Sun 26 Dec` | `Tue 26 Dec` | `Wed 26 Dec` | `Thu 26 Dec` | 
 | Christmas<br>(additional)         | `Mon 28 Dec` | `Mon 27 Dec`<br>`Tue 28 Dec` |              |              |              | 

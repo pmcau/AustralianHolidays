@@ -175,11 +175,6 @@
     Item3: Easter Saturday
   },
   {
-    Item1: 2024-03-30,
-    Item2: WA,
-    Item3: Easter Saturday
-  },
-  {
     Item1: 2024-03-31,
     Item2: ACT,
     Item3: Easter Sunday

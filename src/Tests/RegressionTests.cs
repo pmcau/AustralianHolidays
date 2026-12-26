@@ -212,6 +212,56 @@ public class RegressionTests
         await Assert.That(new Date(2010, 12, 28).IsTasHoliday()).IsTrue();
     }
 
+    // Public Holidays Act 2023 (SA) s 3(2) and (3): a weekend Christmas Day adds the following Monday. 26 December adds the
+    // Monday after a Saturday, and the Tuesday after a Sunday or a Monday. SafeWork SA lists both days for 2027:
+    // https://www.safework.sa.gov.au/resources/public-holidays
+    [Test]
+    public async Task SaProclamationDayOnSundayOrMondayAddsTuesday()
+    {
+        // 2026: Christmas Friday, 26 December Saturday.
+        await Assert.That(new Date(2026, 12, 28).IsSaHoliday(out var monday2026)).IsTrue();
+        await Assert.That(monday2026).IsEqualTo("Proclamation Day (additional)");
+        await Assert.That(new Date(2026, 12, 29).IsSaHoliday()).IsFalse();
+
+        // 2027: Christmas Saturday, 26 December Sunday.
+        await Assert.That(new Date(2027, 12, 27).IsSaHoliday(out var monday2027)).IsTrue();
+        await Assert.That(monday2027).IsEqualTo("Christmas (additional)");
+        await Assert.That(new Date(2027, 12, 28).IsSaHoliday(out var tuesday2027)).IsTrue();
+        await Assert.That(tuesday2027).IsEqualTo("Proclamation Day (additional)");
+
+        // 2033: Christmas Sunday, 26 December Monday.
+        await Assert.That(new Date(2033, 12, 26).IsSaHoliday(out var monday2033)).IsTrue();
+        await Assert.That(monday2033).IsEqualTo("Proclamation and Boxing Day");
+        await Assert.That(new Date(2033, 12, 27).IsSaHoliday(out var tuesday2033)).IsTrue();
+        await Assert.That(tuesday2033).IsEqualTo("Proclamation Day (additional)");
+
+        // 2028: 26 December is a Tuesday, so nothing is added.
+        await Assert.That(new Date(2028, 12, 27).IsSaHoliday()).IsFalse();
+    }
+
+    // The Public and Bank Holiday Amendment Act 2026 (WA) changes five holidays from 2028. Each list is the whole year
+    // on https://www.wa.gov.au/service/employment/workplace-arrangements/public-holidays-western-australia
+    [Test]
+    public async Task WaHolidaysChangeIn2028()
+    {
+        await Assert.That(Dates(2027)).IsEqualTo("0101 0126 0301 0326 0328 0329 0425 0426 0607 0927 1225 1226 1227 1228");
+        await Assert.That(Dates(2028)).IsEqualTo("0101 0103 0126 0313 0414 0415 0416 0417 0425 0612 0925 1113 1225 1226");
+        // A State general election moves Labour Day to the third Monday in March 2029.
+        await Assert.That(Dates(2029)).IsEqualTo("0101 0126 0319 0330 0331 0401 0402 0425 0611 0924 1112 1225 1226");
+
+        await Assert.That(new Date(2028, 3, 13).IsWaHoliday(out var march)).IsTrue();
+        await Assert.That(march).IsEqualTo("Labour Day");
+        await Assert.That(new Date(2028, 6, 12).IsWaHoliday(out var june)).IsTrue();
+        await Assert.That(june).IsEqualTo("King's Birthday");
+        await Assert.That(new Date(2028, 9, 25).IsWaHoliday(out var september)).IsTrue();
+        await Assert.That(september).IsEqualTo("Show Day (Subject to proclamation)");
+        await Assert.That(new Date(2028, 11, 13).IsWaHoliday(out var november)).IsTrue();
+        await Assert.That(november).IsEqualTo("Western Australia Day");
+
+        static string Dates(int year) =>
+            string.Join(' ', Holidays.ForWa(year).Keys.Order().Select(_ => _.ToString("MMdd", CultureInfo.InvariantCulture)));
+    }
+
     // Queensland moved a weekend New Year's Day to the Monday until 2010. The Holidays Amendment Act 2010
     // made both 1 and 3 January 2011 holidays, and from Christmas 2011 the Holidays Act 1983 adds the Monday.
     [Test]

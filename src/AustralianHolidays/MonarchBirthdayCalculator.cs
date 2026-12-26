@@ -24,23 +24,19 @@
 
     public static (Date, string) GetMonarchBirthdayWa(int year)
     {
-        var birthday = GetBirthday(year);
+        // The Public and Bank Holiday Amendment Act 2026 (WA) moves it to the second Monday in June, as in most states.
+        // Reference: https://www.wa.gov.au/government/announcements/changes-was-public-holidays-commence-2028
+        if (year >= 2028)
+        {
+            return GetMonarchBirthday(year);
+        }
+
+        var birthday = Extensions.GetFirstMondayFrom(new(year, September, 23));
         if (year > 2022)
         {
             return (birthday, "King's Birthday");
         }
 
         return (birthday, "Queen's Birthday");
-
-        static Date GetBirthday(int year)
-        {
-            var date = new Date(year, 9, 23);
-            while (date.DayOfWeek != DayOfWeek.Monday)
-            {
-                date = date.AddDays(1);
-            }
-
-            return date;
-        }
     }
 }

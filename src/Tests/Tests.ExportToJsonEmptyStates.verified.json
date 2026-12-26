@@ -175,11 +175,6 @@
     "name": "Easter Saturday"
   },
   {
-    "date": "2026-04-04",
-    "state": "WA",
-    "name": "Easter Saturday"
-  },
-  {
     "date": "2026-04-05",
     "state": "ACT",
     "name": "Easter Sunday"
@@ -725,11 +720,6 @@
     "name": "Easter Saturday"
   },
   {
-    "date": "2027-03-27",
-    "state": "WA",
-    "name": "Easter Saturday"
-  },
-  {
     "date": "2027-03-28",
     "state": "ACT",
     "name": "Easter Sunday"
@@ -1087,7 +1077,7 @@
   {
     "date": "2027-12-27",
     "state": "SA",
-    "name": "Proclamation Day (additional)"
+    "name": "Christmas (additional)"
   },
   {
     "date": "2027-12-27",
@@ -1123,6 +1113,11 @@
     "date": "2027-12-28",
     "state": "QLD",
     "name": "Christmas (additional)"
+  },
+  {
+    "date": "2027-12-28",
+    "state": "SA",
+    "name": "Proclamation Day (additional)"
   },
   {
     "date": "2027-12-28",
@@ -1265,11 +1260,6 @@
     "name": "Australia Day"
   },
   {
-    "date": "2028-03-06",
-    "state": "WA",
-    "name": "Labour Day"
-  },
-  {
     "date": "2028-03-13",
     "state": "ACT",
     "name": "Canberra Day"
@@ -1287,6 +1277,11 @@
   {
     "date": "2028-03-13",
     "state": "VIC",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2028-03-13",
+    "state": "WA",
     "name": "Labour Day"
   },
   {
@@ -1505,11 +1500,6 @@
     "name": "Reconciliation Day"
   },
   {
-    "date": "2028-06-05",
-    "state": "WA",
-    "name": "Western Australia Day"
-  },
-  {
     "date": "2028-06-12",
     "state": "ACT",
     "name": "King\u0027s Birthday"
@@ -1540,6 +1530,11 @@
     "name": "King\u0027s Birthday"
   },
   {
+    "date": "2028-06-12",
+    "state": "WA",
+    "name": "King\u0027s Birthday"
+  },
+  {
     "date": "2028-08-07",
     "state": "NSW",
     "name": "Bank Holiday"
@@ -1552,7 +1547,7 @@
   {
     "date": "2028-09-25",
     "state": "WA",
-    "name": "King\u0027s Birthday"
+    "name": "Show Day (Subject to proclamation)"
   },
   {
     "date": "2028-09-29",
@@ -1583,6 +1578,11 @@
     "date": "2028-11-07",
     "state": "VIC",
     "name": "Melbourne Cup Day"
+  },
+  {
+    "date": "2028-11-13",
+    "state": "WA",
+    "name": "Western Australia Day"
   },
   {
     "date": "2028-12-24",
@@ -1770,11 +1770,6 @@
     "name": "Australia Day"
   },
   {
-    "date": "2029-03-05",
-    "state": "WA",
-    "name": "Labour Day"
-  },
-  {
     "date": "2029-03-12",
     "state": "ACT",
     "name": "Canberra Day"
@@ -1792,6 +1787,11 @@
   {
     "date": "2029-03-12",
     "state": "VIC",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2029-03-19",
+    "state": "WA",
     "name": "Labour Day"
   },
   {
@@ -2010,11 +2010,6 @@
     "name": "Reconciliation Day"
   },
   {
-    "date": "2029-06-04",
-    "state": "WA",
-    "name": "Western Australia Day"
-  },
-  {
     "date": "2029-06-11",
     "state": "ACT",
     "name": "King\u0027s Birthday"
@@ -2045,6 +2040,11 @@
     "name": "King\u0027s Birthday"
   },
   {
+    "date": "2029-06-11",
+    "state": "WA",
+    "name": "King\u0027s Birthday"
+  },
+  {
     "date": "2029-08-06",
     "state": "NSW",
     "name": "Bank Holiday"
@@ -2057,7 +2057,7 @@
   {
     "date": "2029-09-24",
     "state": "WA",
-    "name": "King\u0027s Birthday"
+    "name": "Show Day (Subject to proclamation)"
   },
   {
     "date": "2029-09-28",
@@ -2088,6 +2088,11 @@
     "date": "2029-11-06",
     "state": "VIC",
     "name": "Melbourne Cup Day"
+  },
+  {
+    "date": "2029-11-12",
+    "state": "WA",
+    "name": "Western Australia Day"
   },
   {
     "date": "2029-12-24",
@@ -2280,11 +2285,6 @@
     "name": "Australia Day (observed)"
   },
   {
-    "date": "2030-03-04",
-    "state": "WA",
-    "name": "Labour Day"
-  },
-  {
     "date": "2030-03-11",
     "state": "ACT",
     "name": "Canberra Day"
@@ -2302,6 +2302,11 @@
   {
     "date": "2030-03-11",
     "state": "VIC",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2030-03-11",
+    "state": "WA",
     "name": "Labour Day"
   },
   {
@@ -2520,11 +2525,6 @@
     "name": "Reconciliation Day"
   },
   {
-    "date": "2030-06-03",
-    "state": "WA",
-    "name": "Western Australia Day"
-  },
-  {
     "date": "2030-06-10",
     "state": "ACT",
     "name": "King\u0027s Birthday"
@@ -2555,6 +2555,11 @@
     "name": "King\u0027s Birthday"
   },
   {
+    "date": "2030-06-10",
+    "state": "WA",
+    "name": "King\u0027s Birthday"
+  },
+  {
     "date": "2030-08-05",
     "state": "NSW",
     "name": "Bank Holiday"
@@ -2567,7 +2572,7 @@
   {
     "date": "2030-09-23",
     "state": "WA",
-    "name": "King\u0027s Birthday"
+    "name": "Show Day (Subject to proclamation)"
   },
   {
     "date": "2030-09-27",
@@ -2598,6 +2603,11 @@
     "date": "2030-11-05",
     "state": "VIC",
     "name": "Melbourne Cup Day"
+  },
+  {
+    "date": "2030-11-11",
+    "state": "WA",
+    "name": "Western Australia Day"
   },
   {
     "date": "2030-12-24",

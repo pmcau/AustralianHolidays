@@ -43,7 +43,8 @@
     Dec 24 Fri - Christmas Eve (partial day)
     Dec 25 Sat - Christmas Day
     Dec 26 Sun - Proclamation Day
-    Dec 27 Mon - Proclamation Day (additional)
+    Dec 27 Mon - Christmas (additional)
+    Dec 28 Tue - Proclamation Day (additional)
     Dec 31 Fri - New Year's Eve (partial day)
 2028
     Jan 01 Sat - New Year's Day

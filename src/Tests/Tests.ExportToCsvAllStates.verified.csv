@@ -34,7 +34,6 @@
 2026-04-04,QLD,Easter Saturday
 2026-04-04,SA,Easter Saturday
 2026-04-04,VIC,Easter Saturday
-2026-04-04,WA,Easter Saturday
 2026-04-05,ACT,Easter Sunday
 2026-04-05,NSW,Easter Sunday
 2026-04-05,NT,Easter Sunday
@@ -144,7 +143,6 @@
 2027-03-27,QLD,Easter Saturday
 2027-03-27,SA,Easter Saturday
 2027-03-27,VIC,Easter Saturday
-2027-03-27,WA,Easter Saturday
 2027-03-28,ACT,Easter Sunday
 2027-03-28,NSW,Easter Sunday
 2027-03-28,NT,Easter Sunday
@@ -216,7 +214,7 @@
 2027-12-27,NSW,Christmas (additional)
 2027-12-27,NT,Christmas (additional)
 2027-12-27,QLD,Christmas (additional)
-2027-12-27,SA,Proclamation Day (additional)
+2027-12-27,SA,Christmas (additional)
 2027-12-27,TAS,Christmas (additional)
 2027-12-27,VIC,Christmas (additional)
 2027-12-27,WA,Christmas (additional)
@@ -224,6 +222,7 @@
 2027-12-28,NSW,Christmas (additional)
 2027-12-28,NT,Christmas (additional)
 2027-12-28,QLD,Christmas (additional)
+2027-12-28,SA,Proclamation Day (additional)
 2027-12-28,TAS,Boxing Day (observed)
 2027-12-28,VIC,Christmas (additional)
 2027-12-28,WA,Christmas (additional)
@@ -252,11 +251,11 @@
 2028-01-26,TAS,Australia Day
 2028-01-26,VIC,Australia Day
 2028-01-26,WA,Australia Day
-2028-03-06,WA,Labour Day
 2028-03-13,ACT,Canberra Day
 2028-03-13,SA,Adelaide Cup Day
 2028-03-13,TAS,Eight Hours Day
 2028-03-13,VIC,Labour Day
+2028-03-13,WA,Labour Day
 2028-04-14,ACT,Good Friday
 2028-04-14,NSW,Good Friday
 2028-04-14,NT,Good Friday
@@ -300,22 +299,23 @@
 2028-05-01,NT,May Day
 2028-05-01,QLD,Labour Day
 2028-05-29,ACT,Reconciliation Day
-2028-06-05,WA,Western Australia Day
 2028-06-12,ACT,King's Birthday
 2028-06-12,NSW,King's Birthday
 2028-06-12,NT,King's Birthday
 2028-06-12,SA,King's Birthday
 2028-06-12,TAS,King's Birthday
 2028-06-12,VIC,King's Birthday
+2028-06-12,WA,King's Birthday
 2028-08-07,NSW,Bank Holiday
 2028-08-07,NT,Picnic Day
-2028-09-25,WA,King's Birthday
+2028-09-25,WA,Show Day (Subject to proclamation)
 2028-09-29,VIC,Friday before AFL Final (Subject to AFL schedule)
 2028-10-02,ACT,Labour Day
 2028-10-02,NSW,Labour Day
 2028-10-02,QLD,King's Birthday
 2028-10-02,SA,Labour Day
 2028-11-07,VIC,Melbourne Cup Day
+2028-11-13,WA,Western Australia Day
 2028-12-24,NT,Christmas Eve (partial day)
 2028-12-24,QLD,Christmas Eve (partial day)
 2028-12-24,SA,Christmas Eve (partial day)
@@ -353,11 +353,11 @@
 2029-01-26,TAS,Australia Day
 2029-01-26,VIC,Australia Day
 2029-01-26,WA,Australia Day
-2029-03-05,WA,Labour Day
 2029-03-12,ACT,Canberra Day
 2029-03-12,SA,Adelaide Cup Day
 2029-03-12,TAS,Eight Hours Day
 2029-03-12,VIC,Labour Day
+2029-03-19,WA,Labour Day
 2029-03-30,ACT,Good Friday
 2029-03-30,NSW,Good Friday
 2029-03-30,NT,Good Friday
@@ -401,22 +401,23 @@
 2029-05-07,NT,May Day
 2029-05-07,QLD,Labour Day
 2029-05-28,ACT,Reconciliation Day
-2029-06-04,WA,Western Australia Day
 2029-06-11,ACT,King's Birthday
 2029-06-11,NSW,King's Birthday
 2029-06-11,NT,King's Birthday
 2029-06-11,SA,King's Birthday
 2029-06-11,TAS,King's Birthday
 2029-06-11,VIC,King's Birthday
+2029-06-11,WA,King's Birthday
 2029-08-06,NSW,Bank Holiday
 2029-08-06,NT,Picnic Day
-2029-09-24,WA,King's Birthday
+2029-09-24,WA,Show Day (Subject to proclamation)
 2029-09-28,VIC,Friday before AFL Final (Subject to AFL schedule)
 2029-10-01,ACT,Labour Day
 2029-10-01,NSW,Labour Day
 2029-10-01,QLD,King's Birthday
 2029-10-01,SA,Labour Day
 2029-11-06,VIC,Melbourne Cup Day
+2029-11-12,WA,Western Australia Day
 2029-12-24,NT,Christmas Eve (partial day)
 2029-12-24,QLD,Christmas Eve (partial day)
 2029-12-24,SA,Christmas Eve (partial day)
@@ -455,11 +456,11 @@
 2030-01-28,TAS,Australia Day (observed)
 2030-01-28,VIC,Australia Day (observed)
 2030-01-28,WA,Australia Day (observed)
-2030-03-04,WA,Labour Day
 2030-03-11,ACT,Canberra Day
 2030-03-11,SA,Adelaide Cup Day
 2030-03-11,TAS,Eight Hours Day
 2030-03-11,VIC,Labour Day
+2030-03-11,WA,Labour Day
 2030-04-19,ACT,Good Friday
 2030-04-19,NSW,Good Friday
 2030-04-19,NT,Good Friday
@@ -503,22 +504,23 @@
 2030-05-06,NT,May Day
 2030-05-06,QLD,Labour Day
 2030-05-27,ACT,Reconciliation Day
-2030-06-03,WA,Western Australia Day
 2030-06-10,ACT,King's Birthday
 2030-06-10,NSW,King's Birthday
 2030-06-10,NT,King's Birthday
 2030-06-10,SA,King's Birthday
 2030-06-10,TAS,King's Birthday
 2030-06-10,VIC,King's Birthday
+2030-06-10,WA,King's Birthday
 2030-08-05,NSW,Bank Holiday
 2030-08-05,NT,Picnic Day
-2030-09-23,WA,King's Birthday
+2030-09-23,WA,Show Day (Subject to proclamation)
 2030-09-27,VIC,Friday before AFL Final (Subject to AFL schedule)
 2030-10-07,ACT,Labour Day
 2030-10-07,NSW,Labour Day
 2030-10-07,QLD,King's Birthday
 2030-10-07,SA,Labour Day
 2030-11-05,VIC,Melbourne Cup Day
+2030-11-11,WA,Western Australia Day
 2030-12-24,NT,Christmas Eve (partial day)
 2030-12-24,QLD,Christmas Eve (partial day)
 2030-12-24,SA,Christmas Eve (partial day)
