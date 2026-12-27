@@ -32,15 +32,14 @@
     Mar 27 Sat - Easter Saturday
     Mar 28 Sun - Easter Sunday
     Mar 29 Mon - Easter Monday
-    Apr 25 Sun - Anzac Day
-    Apr 26 Mon - Anzac Day (additional)
+    Apr 26 Mon - Anzac Day (observed)
     May 03 Mon - Labour Day
     Oct 04 Mon - King's Birthday
     Dec 24 Fri - Christmas Eve (partial day)
     Dec 25 Sat - Christmas Day
     Dec 26 Sun - Boxing Day
     Dec 27 Mon - Christmas (additional)
-    Dec 28 Tue - Christmas (additional)
+    Dec 28 Tue - Boxing Day (additional)
 2028
     Jan 01 Sat - New Year's Day
     Jan 03 Mon - New Year's Day (additional)

@@ -30,7 +30,7 @@
   <Holiday Date="2027-12-25" Name="Christmas Day" />
   <Holiday Date="2027-12-26" Name="Boxing Day" />
   <Holiday Date="2027-12-27" Name="Christmas (additional)" />
-  <Holiday Date="2027-12-28" Name="Christmas (additional)" />
+  <Holiday Date="2027-12-28" Name="Boxing Day (additional)" />
   <Holiday Date="2028-01-01" Name="New Year's Day" />
   <Holiday Date="2028-01-03" Name="New Year's Day (additional)" />
   <Holiday Date="2028-01-26" Name="Australia Day" />
@@ -59,7 +59,6 @@
   <Holiday Date="2029-12-25" Name="Christmas Day" />
   <Holiday Date="2029-12-26" Name="Boxing Day" />
   <Holiday Date="2030-01-01" Name="New Year's Day" />
-  <Holiday Date="2030-01-26" Name="Australia Day (not holiday)" />
   <Holiday Date="2030-01-28" Name="Australia Day (observed)" />
   <Holiday Date="2030-03-11" Name="Canberra Day" />
   <Holiday Date="2030-04-19" Name="Good Friday" />

@@ -1,4 +1,4 @@
-|                                   | 2026         | 2027         | 2028         | 2029         | 2030         |
+﻿|                                   | 2026         | 2027         | 2028         | 2029         | 2030         |
 |-----------------------------------|--------------|--------------|--------------|--------------|--------------|
 | New Year's Day                    | `Thu 01 Jan` | `Fri 01 Jan` | `Sat 01 Jan` | `Mon 01 Jan` | `Tue 01 Jan` | 
 | New Year's Day<br>(additional)    |              |              | `Mon 03 Jan` |              |              | 
@@ -16,4 +16,5 @@
 | King's Birthday                   | `Mon 28 Sep` | `Mon 27 Sep` | `Mon 12 Jun` | `Mon 11 Jun` | `Mon 10 Jun` | 
 | Christmas Day                     | `Fri 25 Dec` | `Sat 25 Dec` | `Mon 25 Dec` | `Tue 25 Dec` | `Wed 25 Dec` | 
 | Boxing Day                        | `Sat 26 Dec` | `Sun 26 Dec` | `Tue 26 Dec` | `Wed 26 Dec` | `Thu 26 Dec` | 
-| Christmas<br>(additional)         | `Mon 28 Dec` | `Mon 27 Dec`<br>`Tue 28 Dec` |              |              |              | 
+| Christmas<br>(additional)         | `Mon 28 Dec` | `Mon 27 Dec` |              |              |              | 
+| Boxing Day<br>(additional)        |              | `Tue 28 Dec` |              |              |              | 

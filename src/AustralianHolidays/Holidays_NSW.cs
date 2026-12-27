@@ -61,7 +61,11 @@ public static partial class Holidays
 
         var anzacDate = AnzacDayCalculator.GetAnzacDay(year);
         yield return (anzacDate, "Anzac Day");
-        if (year >= 2026)
+
+        // Public Holidays Act 2010 s 4(g) gives 25 April only, whatever the day. The Public Holidays Order 2011 cl 6 declares the
+        // Monday in 2026 and 2027, and in no later year.
+        // Reference: https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2011-0081
+        if (year is 2026 or 2027)
         {
             if (anzacDate.DayOfWeek == DayOfWeek.Saturday)
             {
@@ -82,10 +86,19 @@ public static partial class Holidays
 
         yield return MonarchBirthdayCalculator.GetMonarchBirthday(year);
 
-        yield return (Extensions.GetFirstMonday(August, year), "Bank Holiday");
+        // Banks close on the first Monday in August, but "The Bank Holiday is not a declared public holiday" (note 1 to the NSW
+        // Government's list), and it is not in the Public Holidays Act 2010 s 4. So it is not listed from 2027.
+        // Reference: https://www.nsw.gov.au/about-nsw/public-holidays
+        if (year < 2027)
+        {
+            yield return (Extensions.GetFirstMonday(August, year), "Bank Holiday");
+        }
 
         yield return (Extensions.GetFirstMonday(October, year), "Labour Day");
 
+        // Public Holidays Act 2010 s 4(j) and (k): Christmas Day and Boxing Day each add the Monday after a Saturday, or the Tuesday
+        // after a Sunday.
+        // Reference: https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-2010-115
         foreach (var date in ChristmasCalculator.Get(year))
         {
             yield return date;

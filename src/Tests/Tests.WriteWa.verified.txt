@@ -38,7 +38,7 @@
     Dec 25 Sat - Christmas Day
     Dec 26 Sun - Boxing Day
     Dec 27 Mon - Christmas (additional)
-    Dec 28 Tue - Christmas (additional)
+    Dec 28 Tue - Boxing Day (additional)
 2028
     Jan 01 Sat - New Year's Day
     Jan 03 Mon - New Year's Day (additional)
