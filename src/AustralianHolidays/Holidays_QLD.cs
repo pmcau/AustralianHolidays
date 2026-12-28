@@ -71,11 +71,11 @@ public static partial class Holidays
         yield return (easterSunday, "Easter Sunday");
         yield return (easterMonday, "Easter Monday");
 
-        var anzacDate = AnzacDayCalculator.GetAnzacDay(year);
-        yield return (anzacDate, "Anzac Day");
-        if (anzacDate.DayOfWeek == DayOfWeek.Sunday)
+        // Holidays Act 1983 Schedule: a public holiday on "25 April" or, "if 25 April is a Sunday—the following Monday".
+        // Reference: https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-1983-018
+        foreach (var holiday in AnzacDayWithSubstituteMonday(year))
         {
-            yield return (new(year, April, 26), "Anzac Day (additional)");
+            yield return holiday;
         }
 
         yield return (Extensions.GetFirstMonday(May, year), "Labour Day");
@@ -84,6 +84,9 @@ public static partial class Holidays
 
         yield return (ChristmasCalculator.ChristmasEve(year), "Christmas Eve (partial day)");
 
+        // Holidays Act 1983 Schedule: 27 December is a public holiday "only if 25 December is a Saturday or Sunday", and 28 December
+        // "only if 26 December is a Saturday or Sunday".
+        // Reference: https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-1983-018
         foreach (var date in ChristmasCalculator.Get(year))
         {
             yield return date;

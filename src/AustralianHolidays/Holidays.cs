@@ -21,7 +21,6 @@ public static partial class Holidays
     [MemberNotNull(nameof(qldCache))]
     public static void PopulateCache(int startYear, int count)
     {
-        cache = new(BuildForMultipleYears(BuildHolidays, startYear, count));
         actCache = new(BuildForMultipleYears(BuildActHolidays, startYear, count));
         waCache = new(BuildForMultipleYears(BuildWaHolidays, startYear, count));
         nswCache = new(BuildForMultipleYears(BuildNswHolidays, startYear, count));
@@ -30,6 +29,9 @@ public static partial class Holidays
         tasCache = new(BuildForMultipleYears(BuildTasHolidays, startYear, count));
         vicCache = new(BuildForMultipleYears(BuildVicHolidays, startYear, count));
         qldCache = new(BuildForMultipleYears(BuildQldHolidays, startYear, count));
+
+        // Last, because the national holidays are worked out from the states
+        cache = new(BuildForMultipleYears(BuildHolidays, startYear, count));
     }
 
     static IEnumerable<KeyValuePair<int, FrozenDictionary<Date, string>>> BuildForMultipleYears(Func<int, IEnumerable<(Date date, string name)>> action, int startYear, int count)
@@ -208,6 +210,27 @@ public static partial class Holidays
     }
 
     static Date GetAustraliaDay(int year) => new(year, January, 26);
+
+    /// <summary>
+    /// Anzac Day where the following Monday replaces a Sunday 25 April, which is not a public holiday. A Saturday is not replaced.
+    /// Before 2027 a Sunday lists both days. Those years are left as they were.
+    /// </summary>
+    static IEnumerable<(Date date, string name)> AnzacDayWithSubstituteMonday(int year)
+    {
+        var anzacDate = AnzacDayCalculator.GetAnzacDay(year);
+        var isSunday = anzacDate.DayOfWeek == DayOfWeek.Sunday;
+        if (isSunday && year >= 2027)
+        {
+            yield return (new(year, April, 26), "Anzac Day (observed)");
+            yield break;
+        }
+
+        yield return (anzacDate, "Anzac Day");
+        if (isSunday)
+        {
+            yield return (new(year, April, 26), "Anzac Day (additional)");
+        }
+    }
 
     internal static List<int> BuildYears(int? startYear)
     {

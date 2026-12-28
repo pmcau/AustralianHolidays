@@ -86,12 +86,8 @@
       "name": "Easter Monday"
     },
     {
-      "date": "2027-04-25",
-      "name": "Anzac Day"
-    },
-    {
       "date": "2027-04-26",
-      "name": "Anzac Day (additional)"
+      "name": "Anzac Day (observed)"
     },
     {
       "date": "2027-05-03",
@@ -123,7 +119,7 @@
     },
     {
       "date": "2027-12-28",
-      "name": "Christmas (additional)"
+      "name": "Boxing Day (additional)"
     },
     {
       "date": "2027-12-31",

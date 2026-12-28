@@ -23,12 +23,11 @@
   <Holiday Date="2027-04-25" Name="Anzac Day" />
   <Holiday Date="2027-04-26" Name="Anzac Day (additional)" />
   <Holiday Date="2027-06-14" Name="King's Birthday" />
-  <Holiday Date="2027-08-02" Name="Bank Holiday" />
   <Holiday Date="2027-10-04" Name="Labour Day" />
   <Holiday Date="2027-12-25" Name="Christmas Day" />
   <Holiday Date="2027-12-26" Name="Boxing Day" />
   <Holiday Date="2027-12-27" Name="Christmas (additional)" />
-  <Holiday Date="2027-12-28" Name="Christmas (additional)" />
+  <Holiday Date="2027-12-28" Name="Boxing Day (additional)" />
   <Holiday Date="2028-01-01" Name="New Year's Day" />
   <Holiday Date="2028-01-03" Name="New Year's Day (additional)" />
   <Holiday Date="2028-01-26" Name="Australia Day" />
@@ -38,7 +37,6 @@
   <Holiday Date="2028-04-17" Name="Easter Monday" />
   <Holiday Date="2028-04-25" Name="Anzac Day" />
   <Holiday Date="2028-06-12" Name="King's Birthday" />
-  <Holiday Date="2028-08-07" Name="Bank Holiday" />
   <Holiday Date="2028-10-02" Name="Labour Day" />
   <Holiday Date="2028-12-25" Name="Christmas Day" />
   <Holiday Date="2028-12-26" Name="Boxing Day" />
@@ -50,7 +48,6 @@
   <Holiday Date="2029-04-02" Name="Easter Monday" />
   <Holiday Date="2029-04-25" Name="Anzac Day" />
   <Holiday Date="2029-06-11" Name="King's Birthday" />
-  <Holiday Date="2029-08-06" Name="Bank Holiday" />
   <Holiday Date="2029-10-01" Name="Labour Day" />
   <Holiday Date="2029-12-25" Name="Christmas Day" />
   <Holiday Date="2029-12-26" Name="Boxing Day" />
@@ -62,7 +59,6 @@
   <Holiday Date="2030-04-22" Name="Easter Monday" />
   <Holiday Date="2030-04-25" Name="Anzac Day" />
   <Holiday Date="2030-06-10" Name="King's Birthday" />
-  <Holiday Date="2030-08-05" Name="Bank Holiday" />
   <Holiday Date="2030-10-07" Name="Labour Day" />
   <Holiday Date="2030-12-25" Name="Christmas Day" />
   <Holiday Date="2030-12-26" Name="Boxing Day" />

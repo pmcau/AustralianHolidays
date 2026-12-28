@@ -67,11 +67,11 @@ public static partial class Holidays
         yield return (easterSunday, "Easter Sunday");
         yield return (easterMonday, "Easter Monday");
 
-        var anzacDate = AnzacDayCalculator.GetAnzacDay(year);
-        yield return (anzacDate, "Anzac Day");
-        if (anzacDate.DayOfWeek == DayOfWeek.Sunday)
+        // Public Holidays Act 1981 Sch 2: "25 April (Anzac Day) or, if that day falls on a Sunday, the following Monday".
+        // Reference: https://legislation.nt.gov.au/en/Legislation/PUBLIC-HOLIDAYS-ACT-1981
+        foreach (var holiday in AnzacDayWithSubstituteMonday(year))
         {
-            yield return (new(year, April, 26), "Anzac Day (additional)");
+            yield return holiday;
         }
 
         yield return MonarchBirthdayCalculator.GetMonarchBirthday(year);
@@ -80,7 +80,10 @@ public static partial class Holidays
 
         yield return (ChristmasCalculator.ChristmasEve(year), "Christmas Eve (partial day)");
 
-        foreach (var date in ChristmasCalculator.Get(year))
+        // Public Holidays Act 1981 Sch 2: a weekend Christmas Day adds the following Monday. Boxing Day adds the Monday after a
+        // Saturday, and the Tuesday after a Sunday or a Monday.
+        // Reference: https://legislation.nt.gov.au/en/Legislation/PUBLIC-HOLIDAYS-ACT-1981
+        foreach (var date in ChristmasCalculator.Get(year, sundayChristmasAddsMonday: true))
         {
             yield return date;
         }

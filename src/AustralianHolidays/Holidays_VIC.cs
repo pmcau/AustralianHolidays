@@ -9,7 +9,7 @@ public static partial class Holidays
     {
         /// <summary>
         ///  Determines if the date is a public holiday in Victoria.
-        ///  Reference: https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2026
+        ///  Reference: https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2027
         /// </summary>
         public bool IsVicHoliday() =>
             ForVic(date.Year)
@@ -17,7 +17,7 @@ public static partial class Holidays
 
         /// <summary>
         ///  Determines if the date is a public holiday in Victoria.
-        ///  Reference: https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2026
+        ///  Reference: https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2027
         /// </summary>
         /// <param name="name">The name of the holiday.</param>
         public bool IsVicHoliday([NotNullWhen(true)] out string? name) =>
@@ -37,9 +37,11 @@ public static partial class Holidays
 
     static (Date date, string name) GetAflFinalFriday(int year)
     {
-        // Actual historical dates for AFL Final Friday holiday
+        // Public Holidays Act 1993 s 6(ia): "the Friday before the Australian Football League Grand Final".
+        // Reference: https://content.legislation.vic.gov.au/sites/default/files/2020-04/93-119aa027%20authorised.pdf
+        // Known dates for AFL Final Friday holiday
         // Source: https://publicholidays.com.au/afl-grand-final-holiday/
-        var historicalDates = new Dictionary<int, (int month, int day)>
+        var knownDates = new Dictionary<int, (int month, int day)>
         {
             { 2015, (10, 2) },   // Final: Oct 3, 2015 (first Saturday in October)
             { 2016, (9, 30) },   // Final: Oct 1, 2016
@@ -51,15 +53,19 @@ public static partial class Holidays
             { 2022, (9, 23) },   // Final: Sep 24, 2022
             { 2023, (9, 29) },   // Final: Sep 30, 2023
             { 2024, (9, 27) },   // Final: Sep 28, 2024
-            { 2025, (9, 26) }    // Final: Sep 26, 2025
+            { 2025, (9, 26) },   // Final: Sep 26, 2025
 
             // TODO: 2026 - Friday before AFL Grand Final typically falls on the last Friday in September
             // awaiting exact date upon release of the 2026 AFL schedule.
+
+            // The AFL has set the 2027 Final for Saturday 2 October.
+            // Reference: https://www.afl.com.au/news/1636515/afl-2027-fixture-statement
+            { 2027, (10, 1) }
         };
 
-        if (historicalDates.TryGetValue(year, out var dateInfo))
+        if (knownDates.TryGetValue(year, out var dateInfo))
         {
-            // Use actual historical date (no disclaimer needed)
+            // Use the known date (no disclaimer needed)
             return (new(year, dateInfo.month, dateInfo.day), "Friday before AFL Final");
         }
 
@@ -112,6 +118,9 @@ public static partial class Holidays
         yield return (aflFriday, aflName);
         yield return (Extensions.GetFirstTuesday(November, year), "Melbourne Cup Day");
 
+        // Public Holidays Act 1993 s 6(k) to (m): Christmas Day and Boxing Day each add the Monday after a Saturday, or the Tuesday
+        // after a Sunday.
+        // Reference: https://content.legislation.vic.gov.au/sites/default/files/2020-04/93-119aa027%20authorised.pdf
         foreach (var date in ChristmasCalculator.Get(year))
         {
             yield return date;

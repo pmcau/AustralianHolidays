@@ -11,8 +11,13 @@ public class RegressionTests
         foreach (var state in Enum.GetValues<State>())
         {
             await Assert.That(date.IsHoliday(state, out var name)).IsTrue();
-            await Assert.That(name).Contains("Anzac Day");
             await Assert.That(name).Contains("Easter Sunday");
+
+            // The Northern Territory and Queensland move a Sunday Anzac Day to the Monday.
+            if (state is not (State.NT or State.QLD))
+            {
+                await Assert.That(name).Contains("Anzac Day");
+            }
         }
 
         await Assert.That(Holidays.ForNational(2038).TryGetValue(date, out var national)).IsTrue();
@@ -21,11 +26,11 @@ public class RegressionTests
     }
 
     // The secondary collision the merge also resolves: Easter Monday (26 April 2038) lands on the
-    // substitute day NSW grants because Anzac Day fell on a Sunday.
+    // extra day WA grants because Anzac Day fell on a Sunday.
     [Test]
     public async Task EasterMondayOnAnzacSubstituteMerges()
     {
-        await Assert.That(new Date(2038, 4, 26).IsNswHoliday(out var name)).IsTrue();
+        await Assert.That(new Date(2038, 4, 26).IsWaHoliday(out var name)).IsTrue();
         await Assert.That(name).Contains("Easter Monday");
         await Assert.That(name).Contains("Anzac Day (additional)");
     }
@@ -319,6 +324,175 @@ public class RegressionTests
         await Assert.That(new Date(2006, 1, 2).IsVicHoliday()).IsTrue();
     }
 
+    // A Sunday 25 April is not a public holiday in the Northern Territory or Queensland. The Monday is instead.
+    // Public Holidays Act 1981 (NT) Sch 2: https://legislation.nt.gov.au/en/Legislation/PUBLIC-HOLIDAYS-ACT-1981
+    // Holidays Act 1983 (Qld) Schedule: https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-1983-018
+    [Test]
+    [Arguments(State.NT)]
+    [Arguments(State.QLD)]
+    public async Task SundayAnzacDayMovesToMondayFrom2027(State state)
+    {
+        foreach (var year in (int[])[2027, 2032, 2049])
+        {
+            await Assert.That(new Date(year, 4, 25).IsHoliday(state)).IsFalse();
+            await Assert.That(new Date(year, 4, 26).IsHoliday(state, out var monday)).IsTrue();
+            await Assert.That(monday).IsEqualTo("Anzac Day (observed)");
+        }
+
+        // 2038: the Sunday is still Easter Sunday, and the Monday is Easter Monday as well.
+        await Assert.That(new Date(2038, 4, 25).IsHoliday(state, out var sunday2038)).IsTrue();
+        await Assert.That(sunday2038).IsEqualTo("Easter Sunday");
+        await Assert.That(new Date(2038, 4, 26).IsHoliday(state, out var monday2038)).IsTrue();
+        await Assert.That(monday2038).IsEqualTo("Easter Monday and Anzac Day (observed)");
+
+        // 2037: a Saturday stays where it is, and adds nothing.
+        await Assert.That(new Date(2037, 4, 25).IsHoliday(state)).IsTrue();
+        await Assert.That(new Date(2037, 4, 27).IsHoliday(state)).IsFalse();
+
+        // 2021 is left as it was, with both days.
+        await Assert.That(new Date(2021, 4, 25).IsHoliday(state)).IsTrue();
+        await Assert.That(new Date(2021, 4, 26).IsHoliday(state, out var monday2021)).IsTrue();
+        await Assert.That(monday2021).IsEqualTo("Anzac Day (additional)");
+    }
+
+    // Public Holidays Act 2010 (NSW) s 4(g) gives 25 April only. The Public Holidays Order 2011 cl 6 declares the Monday in 2026
+    // and 2027, and in no later year: https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2011-0081
+    [Test]
+    public async Task NswAnzacDayAddsMondayOnlyWhereDeclared()
+    {
+        await Assert.That(new Date(2026, 4, 27).IsNswHoliday(out var monday2026)).IsTrue();
+        await Assert.That(monday2026).IsEqualTo("Anzac Day (additional)");
+        await Assert.That(new Date(2027, 4, 26).IsNswHoliday(out var monday2027)).IsTrue();
+        await Assert.That(monday2027).IsEqualTo("Anzac Day (additional)");
+
+        // 2032 is a Sunday and 2037 a Saturday.
+        await Assert.That(new Date(2032, 4, 25).IsNswHoliday()).IsTrue();
+        await Assert.That(new Date(2032, 4, 26).IsNswHoliday()).IsFalse();
+        await Assert.That(new Date(2037, 4, 25).IsNswHoliday()).IsTrue();
+        await Assert.That(new Date(2037, 4, 27).IsNswHoliday()).IsFalse();
+
+        await Assert.That(new Date(2038, 4, 26).IsNswHoliday(out var monday2038)).IsTrue();
+        await Assert.That(monday2038).IsEqualTo("Easter Monday");
+    }
+
+    // "The Bank Holiday is not a declared public holiday": https://www.nsw.gov.au/about-nsw/public-holidays
+    [Test]
+    public async Task NswBankHolidayIsNotListedFrom2027()
+    {
+        await Assert.That(new Date(2026, 8, 3).IsNswHoliday(out var name)).IsTrue();
+        await Assert.That(name).IsEqualTo("Bank Holiday");
+        await Assert.That(new Date(2027, 8, 2).IsNswHoliday()).IsFalse();
+        await Assert.That(Holidays.ForNsw(2028).Values).DoesNotContain("Bank Holiday");
+    }
+
+    // Public Holidays Act 1993 (Vic) s 6(ia) is the Friday before the AFL Grand Final, which the AFL has set for Saturday
+    // 2 October 2027: https://www.afl.com.au/news/1636515/afl-2027-fixture-statement
+    [Test]
+    public async Task VicAflFinalFridayIsInOctober2027()
+    {
+        await Assert.That(new Date(2027, 9, 24).IsVicHoliday()).IsFalse();
+        await Assert.That(new Date(2027, 10, 1).IsVicHoliday(out var name2027)).IsTrue();
+        await Assert.That(name2027).IsEqualTo("Friday before AFL Final");
+
+        // The AFL has not set 2028.
+        await Assert.That(new Date(2028, 9, 29).IsVicHoliday(out var name2028)).IsTrue();
+        await Assert.That(name2028).IsEqualTo("Friday before AFL Final (Subject to AFL schedule)");
+    }
+
+    // Holidays Act 1958 (ACT) s 3(1)(a)(ii): a weekend 26 January moves to the following Monday, and the weekend day is not a
+    // public holiday: https://www.legislation.act.gov.au/DownloadFile/a/1958-19/current/PDF/1958-19.PDF
+    [Test]
+    public async Task ActWeekendAustraliaDayIsNotListedFrom2027()
+    {
+        // 2030 is a Saturday and 2031 a Sunday.
+        await Assert.That(new Date(2030, 1, 26).IsActHoliday()).IsFalse();
+        await Assert.That(new Date(2030, 1, 28).IsActHoliday(out var monday2030)).IsTrue();
+        await Assert.That(monday2030).IsEqualTo("Australia Day (observed)");
+        await Assert.That(new Date(2031, 1, 26).IsActHoliday()).IsFalse();
+        await Assert.That(new Date(2031, 1, 27).IsActHoliday(out var monday2031)).IsTrue();
+        await Assert.That(monday2031).IsEqualTo("Australia Day (observed)");
+
+        // 2025 is left as it was.
+        await Assert.That(new Date(2025, 1, 26).IsActHoliday(out var sunday2025)).IsTrue();
+        await Assert.That(sunday2025).IsEqualTo("Australia Day (not holiday)");
+    }
+
+    // A weekend Boxing Day adds 28 December, so that day is named after Boxing Day.
+    // ACT: Holidays Act 1958 s 3(1)(a)(xiii). NSW: Public Holidays Act 2010 s 4(k). NT: Public Holidays Act 1981 Sch 2.
+    // QLD: Holidays Act 1983 Schedule. VIC: Public Holidays Act 1993 s 6(m). WA: Public and Bank Holidays Act 1972 Second Schedule.
+    // Each is linked beside its rule in Holidays_{State}.cs.
+    [Test]
+    [Arguments(State.ACT)]
+    [Arguments(State.NSW)]
+    [Arguments(State.NT)]
+    [Arguments(State.QLD)]
+    [Arguments(State.VIC)]
+    [Arguments(State.WA)]
+    public async Task WeekendBoxingDayNamesItsExtraDayFrom2027(State state)
+    {
+        // 2027: Christmas Saturday, Boxing Day Sunday.
+        await Assert.That(new Date(2027, 12, 27).IsHoliday(state, out var monday2027)).IsTrue();
+        await Assert.That(monday2027).IsEqualTo("Christmas (additional)");
+        await Assert.That(new Date(2027, 12, 28).IsHoliday(state, out var tuesday2027)).IsTrue();
+        await Assert.That(tuesday2027).IsEqualTo("Boxing Day (additional)");
+
+        // 2037: Christmas Friday, Boxing Day Saturday.
+        await Assert.That(new Date(2037, 12, 28).IsHoliday(state, out var monday2037)).IsTrue();
+        await Assert.That(monday2037).IsEqualTo("Boxing Day (additional)");
+
+        // 2026 has the same weekdays as 2037, and is left as it was.
+        await Assert.That(new Date(2026, 12, 28).IsHoliday(state, out var monday2026)).IsTrue();
+        await Assert.That(monday2026).IsEqualTo("Christmas (additional)");
+    }
+
+    // A Sunday Christmas Day adds the Tuesday in most states. In the Northern Territory and Western Australia it adds the Monday,
+    // and it is Boxing Day, "on a Sunday or Monday", that adds the Tuesday.
+    // Public Holidays Act 1981 (NT) Sch 2: https://legislation.nt.gov.au/en/Legislation/PUBLIC-HOLIDAYS-ACT-1981
+    // Public and Bank Holidays Act 1972 (WA) Second Schedule: https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49950.pdf/$FILE/Public%20and%20Bank%20Holidays%20Act%201972%20-%20%5B02-h0-00%5D.pdf
+    [Test]
+    [Arguments(State.ACT, "Christmas (additional)")]
+    [Arguments(State.NSW, "Christmas (additional)")]
+    [Arguments(State.NT, "Boxing Day (additional)")]
+    [Arguments(State.QLD, "Christmas (additional)")]
+    [Arguments(State.VIC, "Christmas (additional)")]
+    [Arguments(State.WA, "Boxing Day (additional)")]
+    public async Task SundayChristmasNamesTheTuesday(State state, string expected)
+    {
+        await Assert.That(new Date(2033, 12, 26).IsHoliday(state, out var monday2033)).IsTrue();
+        await Assert.That(monday2033).IsEqualTo("Boxing Day");
+        await Assert.That(new Date(2033, 12, 27).IsHoliday(state, out var tuesday2033)).IsTrue();
+        await Assert.That(tuesday2033).IsEqualTo(expected);
+        await Assert.That(new Date(2033, 12, 28).IsHoliday(state)).IsFalse();
+
+        // 2022 has the same weekdays, and is left as it was.
+        await Assert.That(new Date(2022, 12, 27).IsHoliday(state, out var tuesday2022)).IsTrue();
+        await Assert.That(tuesday2022).IsEqualTo("Christmas (additional)");
+    }
+
+    // From 2027 a national holiday is a day that every state has. Tasmania has no Easter Saturday and moves a weekend New Year's
+    // Day and Boxing Day, and the Northern Territory and Queensland move a Sunday Anzac Day.
+    [Test]
+    public async Task NationalHolidaysAreInEveryStateFrom2027()
+    {
+        await Assert.That(Dates(2027)).IsEqualTo("0101 0126 0326 0328 0329 1225 1227 1228");
+        await Assert.That(Dates(2028)).IsEqualTo("0103 0126 0414 0416 0417 0425 1225 1226");
+        await Assert.That(Dates(2037)).IsEqualTo("0101 0126 0403 0405 0406 0425 1225 1228");
+
+        // States name some days differently, so each takes the commonest name.
+        await Assert.That(new Date(2027, 12, 28).IsNationalHoliday(out var december2027)).IsTrue();
+        await Assert.That(december2027).IsEqualTo("Boxing Day (additional)");
+        await Assert.That(new Date(2028, 1, 3).IsNationalHoliday(out var january2028)).IsTrue();
+        await Assert.That(january2028).IsEqualTo("New Year's Day (additional)");
+        await Assert.That(new Date(2033, 12, 27).IsNationalHoliday(out var december2033)).IsTrue();
+        await Assert.That(december2033).IsEqualTo("Christmas (additional)");
+
+        // 2026 is left as it was, with Easter Saturday, the Monday after Anzac Day and a Saturday Boxing Day.
+        await Assert.That(Dates(2026)).IsEqualTo("0101 0126 0403 0404 0405 0406 0425 0427 1225 1226 1228");
+
+        static string Dates(int year) =>
+            string.Join(' ', Holidays.ForNational(year).Keys.Order().Select(_ => _.ToString("MMdd", CultureInfo.InvariantCulture)));
+    }
+
     // A multi-state ICS event's UID used to include the states sharing that holiday, so when a state
     // started observing it (as QLD and VIC did for 3 January 2028) the UID changed and calendar apps
     // showed a second event. The UID now depends only on the states requested.
@@ -327,8 +501,8 @@ public class RegressionTests
     {
         var ics = await Holidays.ExportToIcs([State.NSW, State.VIC], 2028, 1);
 
-        // Bank Holiday is NSW only, Melbourne Cup Day is VIC only, and Christmas Day is both.
-        await Assert.That(ics).Contains("UID:20280807_Bank Holiday_NSW, VIC@AustralianHolidays");
+        // Labour Day in October is NSW only, Melbourne Cup Day is VIC only, and Christmas Day is both.
+        await Assert.That(ics).Contains("UID:20281002_Labour Day_NSW, VIC@AustralianHolidays");
         await Assert.That(ics).Contains("UID:20281107_Melbourne Cup Day_NSW, VIC@AustralianHolidays");
         await Assert.That(ics).Contains("UID:20281225_Christmas Day_NSW, VIC@AustralianHolidays");
 

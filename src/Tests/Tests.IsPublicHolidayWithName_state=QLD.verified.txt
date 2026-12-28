@@ -41,15 +41,14 @@
 2027 Mar 27 Sat Easter Saturday
 2027 Mar 28 Sun Easter Sunday
 2027 Mar 29 Mon Easter Monday
-2027 Apr 25 Sun Anzac Day
-2027 Apr 26 Mon Anzac Day (additional)
+2027 Apr 26 Mon Anzac Day (observed)
 2027 May 03 Mon Labour Day
 2027 Oct 04 Mon King's Birthday
 2027 Dec 24 Fri Christmas Eve (partial day)
 2027 Dec 25 Sat Christmas Day
 2027 Dec 26 Sun Boxing Day
 2027 Dec 27 Mon Christmas (additional)
-2027 Dec 28 Tue Christmas (additional)
+2027 Dec 28 Tue Boxing Day (additional)
 2028 Jan 01 Sat New Year's Day
 2028 Jan 03 Mon New Year's Day (additional)
 2028 Jan 26 Wed Australia Day
@@ -105,15 +104,14 @@
 2032 Mar 27 Sat Easter Saturday
 2032 Mar 28 Sun Easter Sunday
 2032 Mar 29 Mon Easter Monday
-2032 Apr 25 Sun Anzac Day
-2032 Apr 26 Mon Anzac Day (additional)
+2032 Apr 26 Mon Anzac Day (observed)
 2032 May 03 Mon Labour Day
 2032 Oct 04 Mon King's Birthday
 2032 Dec 24 Fri Christmas Eve (partial day)
 2032 Dec 25 Sat Christmas Day
 2032 Dec 26 Sun Boxing Day
 2032 Dec 27 Mon Christmas (additional)
-2032 Dec 28 Tue Christmas (additional)
+2032 Dec 28 Tue Boxing Day (additional)
 2033 Jan 01 Sat New Year's Day
 2033 Jan 03 Mon New Year's Day (additional)
 2033 Jan 26 Wed Australia Day

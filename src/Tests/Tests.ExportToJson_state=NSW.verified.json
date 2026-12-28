@@ -94,10 +94,6 @@
       "name": "King\u0027s Birthday"
     },
     {
-      "date": "2027-08-02",
-      "name": "Bank Holiday"
-    },
-    {
       "date": "2027-10-04",
       "name": "Labour Day"
     },
@@ -115,7 +111,7 @@
     },
     {
       "date": "2027-12-28",
-      "name": "Christmas (additional)"
+      "name": "Boxing Day (additional)"
     },
     {
       "date": "2028-01-01",
@@ -152,10 +148,6 @@
     {
       "date": "2028-06-12",
       "name": "King\u0027s Birthday"
-    },
-    {
-      "date": "2028-08-07",
-      "name": "Bank Holiday"
     },
     {
       "date": "2028-10-02",
@@ -202,10 +194,6 @@
       "name": "King\u0027s Birthday"
     },
     {
-      "date": "2029-08-06",
-      "name": "Bank Holiday"
-    },
-    {
       "date": "2029-10-01",
       "name": "Labour Day"
     },
@@ -248,10 +236,6 @@
     {
       "date": "2030-06-10",
       "name": "King\u0027s Birthday"
-    },
-    {
-      "date": "2030-08-05",
-      "name": "Bank Holiday"
     },
     {
       "date": "2030-10-07",

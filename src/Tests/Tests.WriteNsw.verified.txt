@@ -36,12 +36,11 @@
     Apr 25 Sun - Anzac Day
     Apr 26 Mon - Anzac Day (additional)
     Jun 14 Mon - King's Birthday
-    Aug 02 Mon - Bank Holiday
     Oct 04 Mon - Labour Day
     Dec 25 Sat - Christmas Day
     Dec 26 Sun - Boxing Day
     Dec 27 Mon - Christmas (additional)
-    Dec 28 Tue - Christmas (additional)
+    Dec 28 Tue - Boxing Day (additional)
 2028
     Jan 01 Sat - New Year's Day
     Jan 03 Mon - New Year's Day (additional)
@@ -52,7 +51,6 @@
     Apr 17 Mon - Easter Monday
     Apr 25 Tue - Anzac Day
     Jun 12 Mon - King's Birthday
-    Aug 07 Mon - Bank Holiday
     Oct 02 Mon - Labour Day
     Dec 25 Mon - Christmas Day
     Dec 26 Tue - Boxing Day
@@ -65,7 +63,6 @@
     Apr 02 Mon - Easter Monday
     Apr 25 Wed - Anzac Day
     Jun 11 Mon - King's Birthday
-    Aug 06 Mon - Bank Holiday
     Oct 01 Mon - Labour Day
     Dec 25 Tue - Christmas Day
     Dec 26 Wed - Boxing Day
@@ -78,7 +75,6 @@
     Apr 22 Mon - Easter Monday
     Apr 25 Thu - Anzac Day
     Jun 10 Mon - King's Birthday
-    Aug 05 Mon - Bank Holiday
     Oct 07 Mon - Labour Day
     Dec 25 Wed - Christmas Day
     Dec 26 Thu - Boxing Day

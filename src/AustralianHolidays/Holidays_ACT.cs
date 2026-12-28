@@ -48,7 +48,14 @@ public static partial class Holidays
         }
         else
         {
-            yield return (australiaDay, "Australia Day (not holiday)");
+            // Holidays Act 1958 s 3(1)(a)(ii): "26 January (Australia Day), or, if that day falls on a Saturday or Sunday, the
+            // following Monday". The weekend day is not a public holiday, so it is not listed from 2027.
+            // Reference: https://www.legislation.act.gov.au/DownloadFile/a/1958-19/current/PDF/1958-19.PDF
+            if (year < 2027)
+            {
+                yield return (australiaDay, "Australia Day (not holiday)");
+            }
+
             if (australiaDay.DayOfWeek == DayOfWeek.Saturday)
             {
                 yield return (new(year, January, 28), "Australia Day (observed)");
@@ -85,6 +92,9 @@ public static partial class Holidays
 
         yield return (Extensions.GetFirstMonday(October, year), "Labour Day");
 
+        // Holidays Act 1958 s 3(1)(a)(xii) and (xiii): Christmas Day and Boxing Day each add the Monday after a Saturday, or the
+        // Tuesday after a Sunday.
+        // Reference: https://www.legislation.act.gov.au/DownloadFile/a/1958-19/current/PDF/1958-19.PDF
         foreach (var date in ChristmasCalculator.Get(year))
         {
             yield return date;

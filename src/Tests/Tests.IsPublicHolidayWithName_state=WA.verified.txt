@@ -46,7 +46,7 @@
 2027 Dec 25 Sat Christmas Day
 2027 Dec 26 Sun Boxing Day
 2027 Dec 27 Mon Christmas (additional)
-2027 Dec 28 Tue Christmas (additional)
+2027 Dec 28 Tue Boxing Day (additional)
 2028 Jan 01 Sat New Year's Day
 2028 Jan 03 Mon New Year's Day (additional)
 2028 Jan 26 Wed Australia Day
@@ -115,7 +115,7 @@
 2032 Dec 25 Sat Christmas Day
 2032 Dec 26 Sun Boxing Day
 2032 Dec 27 Mon Christmas (additional)
-2032 Dec 28 Tue Christmas (additional)
+2032 Dec 28 Tue Boxing Day (additional)
 2033 Jan 01 Sat New Year's Day
 2033 Jan 03 Mon New Year's Day (additional)
 2033 Jan 26 Wed Australia Day
@@ -130,7 +130,7 @@
 2033 Nov 14 Mon Western Australia Day
 2033 Dec 25 Sun Christmas Day
 2033 Dec 26 Mon Boxing Day
-2033 Dec 27 Tue Christmas (additional)
+2033 Dec 27 Tue Boxing Day (additional)
 2034 Jan 01 Sun New Year's Day
 2034 Jan 02 Mon New Year's Day (additional)
 2034 Jan 26 Thu Australia Day
