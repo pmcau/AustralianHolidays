@@ -11,7 +11,19 @@ public static class ChristmasCalculator
     public static Date BoxingDay(int year) =>
         new(year, 12, 26);
 
-    public static IEnumerable<(Date date, string name)> Get(int year)
+    /// <summary>
+    /// Christmas Day, Boxing Day and the extra day that each adds when it falls on a weekend: the Monday after a Saturday, or the
+    /// Tuesday after a Sunday.
+    /// </summary>
+    public static IEnumerable<(Date date, string name)> Get(int year) =>
+        Get(year, sundayChristmasAddsMonday: false);
+
+    /// <param name="year">The year to build.</param>
+    /// <param name="sundayChristmasAddsMonday">
+    /// True for the Northern Territory and Western Australia, where a Sunday Christmas Day adds the Monday. That is already Boxing
+    /// Day, which then adds the Tuesday.
+    /// </param>
+    internal static IEnumerable<(Date date, string name)> Get(int year, bool sundayChristmasAddsMonday)
     {
         var christmasDay = ChristmasDay(year);
         var boxingDay = BoxingDay(year);
@@ -19,27 +31,24 @@ public static class ChristmasCalculator
         yield return (christmasDay, "Christmas Day");
         yield return (boxingDay, "Boxing Day");
 
-        // Only add substitute days when Christmas or Boxing Day fall on a weekend
-        var christmasOnWeekend = !christmasDay.IsWeekday();
-        var boxingDayOnWeekend = !boxingDay.IsWeekday();
+        // Before 2027 every extra day is named after Christmas Day. Those years are left as they were.
+        const string christmasAdditional = "Christmas (additional)";
+        var boxingDayAdditional = year >= 2027 ? "Boxing Day (additional)" : christmasAdditional;
 
-        if (christmasOnWeekend || boxingDayOnWeekend)
+        // 27 December is the Monday after a Saturday Christmas Day, or the Tuesday after a Sunday one.
+        if (christmasDay.DayOfWeek == DayOfWeek.Saturday)
         {
-            // Find the next weekday after Boxing Day for the first substitute
-            var nextWeekday = boxingDay.AddDays(1);
-            while (!nextWeekday.IsWeekday())
-            {
-                nextWeekday = nextWeekday.AddDays(1);
-            }
-            yield return (nextWeekday, "Christmas (additional)");
+            yield return (new(year, 12, 27), christmasAdditional);
+        }
+        else if (christmasDay.DayOfWeek == DayOfWeek.Sunday)
+        {
+            yield return (new(year, 12, 27), sundayChristmasAddsMonday ? boxingDayAdditional : christmasAdditional);
+        }
 
-            // If BOTH Christmas and Boxing Day are on weekend, we need a second substitute
-            // (i.e., Christmas on Saturday and Boxing Day on Sunday)
-            if (christmasOnWeekend && boxingDayOnWeekend)
-            {
-                var secondWeekday = nextWeekday.AddDays(1);
-                yield return (secondWeekday, "Christmas (additional)");
-            }
+        // 28 December is the Monday after a Saturday Boxing Day, or the Tuesday after a Sunday one.
+        if (!boxingDay.IsWeekday())
+        {
+            yield return (new(year, 12, 28), boxingDayAdditional);
         }
     }
 }

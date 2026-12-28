@@ -816,16 +816,6 @@
   },
   {
     "date": "2027-04-25",
-    "state": "NT",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2027-04-25",
-    "state": "QLD",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2027-04-25",
     "state": "SA",
     "name": "Anzac Day"
   },
@@ -857,12 +847,12 @@
   {
     "date": "2027-04-26",
     "state": "NT",
-    "name": "Anzac Day (additional)"
+    "name": "Anzac Day (observed)"
   },
   {
     "date": "2027-04-26",
     "state": "QLD",
-    "name": "Anzac Day (additional)"
+    "name": "Anzac Day (observed)"
   },
   {
     "date": "2027-04-26",
@@ -921,23 +911,18 @@
   },
   {
     "date": "2027-08-02",
-    "state": "NSW",
-    "name": "Bank Holiday"
-  },
-  {
-    "date": "2027-08-02",
     "state": "NT",
     "name": "Picnic Day"
-  },
-  {
-    "date": "2027-09-24",
-    "state": "VIC",
-    "name": "Friday before AFL Final (Subject to AFL schedule)"
   },
   {
     "date": "2027-09-27",
     "state": "WA",
     "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2027-10-01",
+    "state": "VIC",
+    "name": "Friday before AFL Final"
   },
   {
     "date": "2027-10-04",
@@ -1097,22 +1082,22 @@
   {
     "date": "2027-12-28",
     "state": "ACT",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (additional)"
   },
   {
     "date": "2027-12-28",
     "state": "NSW",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (additional)"
   },
   {
     "date": "2027-12-28",
     "state": "NT",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (additional)"
   },
   {
     "date": "2027-12-28",
     "state": "QLD",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (additional)"
   },
   {
     "date": "2027-12-28",
@@ -1127,12 +1112,12 @@
   {
     "date": "2027-12-28",
     "state": "VIC",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (additional)"
   },
   {
     "date": "2027-12-28",
     "state": "WA",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (additional)"
   },
   {
     "date": "2027-12-31",
@@ -1533,11 +1518,6 @@
     "date": "2028-06-12",
     "state": "WA",
     "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2028-08-07",
-    "state": "NSW",
-    "name": "Bank Holiday"
   },
   {
     "date": "2028-08-07",
@@ -2046,11 +2026,6 @@
   },
   {
     "date": "2029-08-06",
-    "state": "NSW",
-    "name": "Bank Holiday"
-  },
-  {
-    "date": "2029-08-06",
     "state": "NT",
     "name": "Picnic Day"
   },
@@ -2238,11 +2213,6 @@
     "date": "2030-01-01",
     "state": "WA",
     "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2030-01-26",
-    "state": "ACT",
-    "name": "Australia Day (not holiday)"
   },
   {
     "date": "2030-01-28",
@@ -2558,11 +2528,6 @@
     "date": "2030-06-10",
     "state": "WA",
     "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2030-08-05",
-    "state": "NSW",
-    "name": "Bank Holiday"
   },
   {
     "date": "2030-08-05",

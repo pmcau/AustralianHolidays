@@ -33,7 +33,25 @@ public static partial class Holidays
                 BuildHolidays(year)
                     .ToHolidayDictionary());
 
-    static IEnumerable<(Date date, string name)> BuildHolidays(int year)
+    // Before 2027 the list has some days that not every state has, and lacks some that every state has. Those years are left as
+    // they were.
+    static IEnumerable<(Date date, string name)> BuildHolidays(int year) =>
+        year >= 2027
+            ? BuildHolidaysInEveryState(year)
+            : BuildHolidaysBefore2027(year);
+
+    /// <summary>
+    /// The days that are a public holiday in every state. States can name the same day differently, such as Boxing Day and
+    /// Proclamation Day, so each takes the commonest name.
+    /// </summary>
+    static IEnumerable<(Date date, string name)> BuildHolidaysInEveryState(int year) =>
+        states
+            .SelectMany(_ => DeriveGetHolidaysAction(_)(year))
+            .GroupBy(_ => _.Key, _ => _.Value)
+            .Where(_ => _.Count() == states.Length)
+            .Select(_ => (_.Key, _.GroupBy(_ => _).MaxBy(_ => _.Count())!.Key));
+
+    static IEnumerable<(Date date, string name)> BuildHolidaysBefore2027(int year)
     {
         yield return (new(year, January, 1), "New Year's Day");
 

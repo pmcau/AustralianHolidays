@@ -230,14 +230,9 @@
     "name": "King\u0027s Birthday"
   },
   {
-    "date": "2027-08-02",
-    "state": "NSW",
-    "name": "Bank Holiday"
-  },
-  {
-    "date": "2027-09-24",
+    "date": "2027-10-01",
     "state": "VIC",
-    "name": "Friday before AFL Final (Subject to AFL schedule)"
+    "name": "Friday before AFL Final"
   },
   {
     "date": "2027-10-04",
@@ -282,12 +277,12 @@
   {
     "date": "2027-12-28",
     "state": "NSW",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (additional)"
   },
   {
     "date": "2027-12-28",
     "state": "VIC",
-    "name": "Christmas (additional)"
+    "name": "Boxing Day (additional)"
   },
   {
     "date": "2028-01-01",
@@ -383,11 +378,6 @@
     "date": "2028-06-12",
     "state": "VIC",
     "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2028-08-07",
-    "state": "NSW",
-    "name": "Bank Holiday"
   },
   {
     "date": "2028-09-29",
@@ -510,11 +500,6 @@
     "name": "King\u0027s Birthday"
   },
   {
-    "date": "2029-08-06",
-    "state": "NSW",
-    "name": "Bank Holiday"
-  },
-  {
     "date": "2029-09-28",
     "state": "VIC",
     "name": "Friday before AFL Final (Subject to AFL schedule)"
@@ -633,11 +618,6 @@
     "date": "2030-06-10",
     "state": "VIC",
     "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2030-08-05",
-    "state": "NSW",
-    "name": "Bank Holiday"
   },
   {
     "date": "2030-09-27",

@@ -144,7 +144,10 @@ public static partial class Holidays
             yield return (GetWaShowDay(year), "Show Day (Subject to proclamation)");
         }
 
-        foreach (var date in ChristmasCalculator.Get(year))
+        // Public and Bank Holidays Act 1972 Second Schedule: a weekend Christmas Day adds the following Monday. Boxing Day adds the
+        // Monday after a Saturday, and the Tuesday after a Sunday or a Monday.
+        // Reference: https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49950.pdf/$FILE/Public%20and%20Bank%20Holidays%20Act%201972%20-%20%5B02-h0-00%5D.pdf
+        foreach (var date in ChristmasCalculator.Get(year, sundayChristmasAddsMonday: true))
         {
             yield return date;
         }

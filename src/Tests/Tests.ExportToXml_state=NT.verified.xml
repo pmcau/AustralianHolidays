@@ -21,8 +21,7 @@
   <Holiday Date="2027-03-27" Name="Easter Saturday" />
   <Holiday Date="2027-03-28" Name="Easter Sunday" />
   <Holiday Date="2027-03-29" Name="Easter Monday" />
-  <Holiday Date="2027-04-25" Name="Anzac Day" />
-  <Holiday Date="2027-04-26" Name="Anzac Day (additional)" />
+  <Holiday Date="2027-04-26" Name="Anzac Day (observed)" />
   <Holiday Date="2027-05-03" Name="May Day" />
   <Holiday Date="2027-06-14" Name="King's Birthday" />
   <Holiday Date="2027-08-02" Name="Picnic Day" />
@@ -30,7 +29,7 @@
   <Holiday Date="2027-12-25" Name="Christmas Day" />
   <Holiday Date="2027-12-26" Name="Boxing Day" />
   <Holiday Date="2027-12-27" Name="Christmas (additional)" />
-  <Holiday Date="2027-12-28" Name="Christmas (additional)" />
+  <Holiday Date="2027-12-28" Name="Boxing Day (additional)" />
   <Holiday Date="2027-12-31" Name="New Year's Eve (partial day)" />
   <Holiday Date="2028-01-01" Name="New Year's Day" />
   <Holiday Date="2028-01-03" Name="New Year's Day (additional)" />

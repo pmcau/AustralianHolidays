@@ -45,12 +45,11 @@
 2027 Apr 25 Sun Anzac Day
 2027 Apr 26 Mon Anzac Day (additional)
 2027 Jun 14 Mon King's Birthday
-2027 Aug 02 Mon Bank Holiday
 2027 Oct 04 Mon Labour Day
 2027 Dec 25 Sat Christmas Day
 2027 Dec 26 Sun Boxing Day
 2027 Dec 27 Mon Christmas (additional)
-2027 Dec 28 Tue Christmas (additional)
+2027 Dec 28 Tue Boxing Day (additional)
 2028 Jan 01 Sat New Year's Day
 2028 Jan 03 Mon New Year's Day (additional)
 2028 Jan 26 Wed Australia Day
@@ -60,7 +59,6 @@
 2028 Apr 17 Mon Easter Monday
 2028 Apr 25 Tue Anzac Day
 2028 Jun 12 Mon King's Birthday
-2028 Aug 07 Mon Bank Holiday
 2028 Oct 02 Mon Labour Day
 2028 Dec 25 Mon Christmas Day
 2028 Dec 26 Tue Boxing Day
@@ -72,7 +70,6 @@
 2029 Apr 02 Mon Easter Monday
 2029 Apr 25 Wed Anzac Day
 2029 Jun 11 Mon King's Birthday
-2029 Aug 06 Mon Bank Holiday
 2029 Oct 01 Mon Labour Day
 2029 Dec 25 Tue Christmas Day
 2029 Dec 26 Wed Boxing Day
@@ -84,7 +81,6 @@
 2030 Apr 22 Mon Easter Monday
 2030 Apr 25 Thu Anzac Day
 2030 Jun 10 Mon King's Birthday
-2030 Aug 05 Mon Bank Holiday
 2030 Oct 07 Mon Labour Day
 2030 Dec 25 Wed Christmas Day
 2030 Dec 26 Thu Boxing Day
@@ -96,7 +92,6 @@
 2031 Apr 14 Mon Easter Monday
 2031 Apr 25 Fri Anzac Day
 2031 Jun 09 Mon King's Birthday
-2031 Aug 04 Mon Bank Holiday
 2031 Oct 06 Mon Labour Day
 2031 Dec 25 Thu Christmas Day
 2031 Dec 26 Fri Boxing Day
@@ -107,14 +102,12 @@
 2032 Mar 28 Sun Easter Sunday
 2032 Mar 29 Mon Easter Monday
 2032 Apr 25 Sun Anzac Day
-2032 Apr 26 Mon Anzac Day (additional)
 2032 Jun 14 Mon King's Birthday
-2032 Aug 02 Mon Bank Holiday
 2032 Oct 04 Mon Labour Day
 2032 Dec 25 Sat Christmas Day
 2032 Dec 26 Sun Boxing Day
 2032 Dec 27 Mon Christmas (additional)
-2032 Dec 28 Tue Christmas (additional)
+2032 Dec 28 Tue Boxing Day (additional)
 2033 Jan 01 Sat New Year's Day
 2033 Jan 03 Mon New Year's Day (additional)
 2033 Jan 26 Wed Australia Day
@@ -124,7 +117,6 @@
 2033 Apr 18 Mon Easter Monday
 2033 Apr 25 Mon Anzac Day
 2033 Jun 13 Mon King's Birthday
-2033 Aug 01 Mon Bank Holiday
 2033 Oct 03 Mon Labour Day
 2033 Dec 25 Sun Christmas Day
 2033 Dec 26 Mon Boxing Day
@@ -138,7 +130,6 @@
 2034 Apr 10 Mon Easter Monday
 2034 Apr 25 Tue Anzac Day
 2034 Jun 12 Mon King's Birthday
-2034 Aug 07 Mon Bank Holiday
 2034 Oct 02 Mon Labour Day
 2034 Dec 25 Mon Christmas Day
 2034 Dec 26 Tue Boxing Day
@@ -150,7 +141,6 @@
 2035 Mar 26 Mon Easter Monday
 2035 Apr 25 Wed Anzac Day
 2035 Jun 11 Mon King's Birthday
-2035 Aug 06 Mon Bank Holiday
 2035 Oct 01 Mon Labour Day
 2035 Dec 25 Tue Christmas Day
 2035 Dec 26 Wed Boxing Day
