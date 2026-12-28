@@ -64,3 +64,25 @@
     Autumn: Sat 06 Apr 2030 - Mon 15 Apr 2030
     Winter: Sat 22 Jun 2030 - Mon 15 Jul 2030
     Spring: Sat 21 Sep 2030 - Mon 07 Oct 2030
+2031
+  Terms
+    Term 1: Wed 29 Jan 2031 - Fri 04 Apr 2031
+    Term 2: Wed 16 Apr 2031 - Fri 20 Jun 2031
+    Term 3: Tue 15 Jul 2031 - Fri 19 Sep 2031
+    Term 4: Tue 07 Oct 2031 - Thu 11 Dec 2031
+  Holidays
+    Summer: Fri 13 Dec 2030 - Tue 28 Jan 2031
+    Autumn: Sat 05 Apr 2031 - Tue 15 Apr 2031
+    Winter: Sat 21 Jun 2031 - Mon 14 Jul 2031
+    Spring: Sat 20 Sep 2031 - Mon 06 Oct 2031
+2032
+  Terms
+    Term 1: Wed 28 Jan 2032 - Fri 09 Apr 2032
+    Term 2: Tue 20 Apr 2032 - Fri 25 Jun 2032
+    Term 3: Tue 20 Jul 2032 - Fri 24 Sep 2032
+    Term 4: Tue 12 Oct 2032 - Thu 16 Dec 2032
+  Holidays
+    Summer: Fri 12 Dec 2031 - Tue 27 Jan 2032
+    Autumn: Sat 10 Apr 2032 - Mon 19 Apr 2032
+    Winter: Sat 26 Jun 2032 - Mon 19 Jul 2032
+    Spring: Sat 25 Sep 2032 - Mon 11 Oct 2032

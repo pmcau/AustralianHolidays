@@ -373,7 +373,7 @@ await Assert.That(end).IsEqualTo(new(2025, 1, 1));
 
 School term and holiday dates for Australian **government** schools.
 
-Unlike public holidays, school term dates cannot be calculated. They are set administratively by each state and territory education department and published year by year, so they are stored as data sourced from official calendars and are only available for a bounded range of years (currently 2025 onwards, extending to 2027–2030 depending on the state).
+Unlike public holidays, school term dates cannot be calculated. They are set administratively by each state and territory education department and published year by year, so they are stored as data sourced from official calendars and are only available for a bounded range of years (currently 2025 onwards, extending to 2027–2032 depending on the state).
 
 Each year has four terms; the school holidays are the vacation periods between them (`Autumn`, `Winter`, `Spring`) plus the `Summer` break that spans the new year into Term 1.
 
