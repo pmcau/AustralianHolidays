@@ -595,6 +595,12 @@
   },
   {
     "start": "2027-12-17",
+    "end": "2028-02-09",
+    "state": "TAS",
+    "name": "Summer"
+  },
+  {
+    "start": "2027-12-17",
     "end": "2028-02-01",
     "state": "WA",
     "name": "Summer"
@@ -648,6 +654,12 @@
     "name": "Autumn"
   },
   {
+    "start": "2028-04-14",
+    "end": "2028-05-02",
+    "state": "TAS",
+    "name": "Autumn"
+  },
+  {
     "start": "2028-06-24",
     "end": "2028-07-17",
     "state": "NT",
@@ -684,6 +696,12 @@
     "name": "Winter"
   },
   {
+    "start": "2028-07-08",
+    "end": "2028-07-23",
+    "state": "TAS",
+    "name": "Winter"
+  },
+  {
     "start": "2028-09-16",
     "end": "2028-10-02",
     "state": "QLD",
@@ -717,6 +735,12 @@
     "start": "2028-09-30",
     "end": "2028-10-15",
     "state": "SA",
+    "name": "Spring"
+  },
+  {
+    "start": "2028-09-30",
+    "end": "2028-10-15",
+    "state": "TAS",
     "name": "Spring"
   },
   {

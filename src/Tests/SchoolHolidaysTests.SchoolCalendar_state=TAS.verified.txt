@@ -31,3 +31,14 @@
     Autumn: Sat 10 Apr 2027 - Sun 25 Apr 2027
     Winter: Sat 03 Jul 2027 - Mon 19 Jul 2027
     Spring: Sat 25 Sep 2027 - Sun 10 Oct 2027
+2028
+  Terms
+    Term 1: Thu 10 Feb 2028 - Thu 13 Apr 2028
+    Term 2: Wed 03 May 2028 - Fri 07 Jul 2028
+    Term 3: Mon 24 Jul 2028 - Fri 29 Sep 2028
+    Term 4: Mon 16 Oct 2028 - Thu 21 Dec 2028
+  Holidays
+    Summer: Fri 17 Dec 2027 - Wed 09 Feb 2028
+    Autumn: Fri 14 Apr 2028 - Tue 02 May 2028
+    Winter: Sat 08 Jul 2028 - Sun 23 Jul 2028
+    Spring: Sat 30 Sep 2028 - Sun 15 Oct 2028

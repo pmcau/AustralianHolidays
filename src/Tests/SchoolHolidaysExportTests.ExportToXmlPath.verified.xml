@@ -99,6 +99,7 @@
   <Holiday Start="2027-12-10" End="2028-01-24" State="NT" Name="Summer" />
   <Holiday Start="2027-12-11" End="2028-01-23" State="QLD" Name="Summer" />
   <Holiday Start="2027-12-11" End="2028-01-30" State="SA" Name="Summer" />
+  <Holiday Start="2027-12-17" End="2028-02-09" State="TAS" Name="Summer" />
   <Holiday Start="2027-12-17" End="2028-02-01" State="WA" Name="Summer" />
   <Holiday Start="2027-12-18" End="2028-02-07" State="ACT" Name="Summer" />
   <Holiday Start="2027-12-18" End="2028-01-27" State="VIC" Name="Summer" />
@@ -108,18 +109,21 @@
   <Holiday Start="2028-04-08" End="2028-04-18" State="NT" Name="Autumn" />
   <Holiday Start="2028-04-08" End="2028-04-23" State="WA" Name="Autumn" />
   <Holiday Start="2028-04-14" End="2028-04-30" State="SA" Name="Autumn" />
+  <Holiday Start="2028-04-14" End="2028-05-02" State="TAS" Name="Autumn" />
   <Holiday Start="2028-06-24" End="2028-07-17" State="NT" Name="Winter" />
   <Holiday Start="2028-06-24" End="2028-07-09" State="QLD" Name="Winter" />
   <Holiday Start="2028-07-01" End="2028-07-16" State="VIC" Name="Winter" />
   <Holiday Start="2028-07-01" End="2028-07-16" State="WA" Name="Winter" />
   <Holiday Start="2028-07-08" End="2028-07-24" State="ACT" Name="Winter" />
   <Holiday Start="2028-07-08" End="2028-07-23" State="SA" Name="Winter" />
+  <Holiday Start="2028-07-08" End="2028-07-23" State="TAS" Name="Winter" />
   <Holiday Start="2028-09-16" End="2028-10-02" State="QLD" Name="Spring" />
   <Holiday Start="2028-09-23" End="2028-10-09" State="NT" Name="Spring" />
   <Holiday Start="2028-09-23" End="2028-10-08" State="VIC" Name="Spring" />
   <Holiday Start="2028-09-23" End="2028-10-08" State="WA" Name="Spring" />
   <Holiday Start="2028-09-30" End="2028-10-16" State="ACT" Name="Spring" />
   <Holiday Start="2028-09-30" End="2028-10-15" State="SA" Name="Spring" />
+  <Holiday Start="2028-09-30" End="2028-10-15" State="TAS" Name="Spring" />
   <Holiday Start="2028-12-09" End="2029-01-21" State="QLD" Name="Summer" />
   <Holiday Start="2028-12-15" End="2029-01-29" State="NT" Name="Summer" />
   <Holiday Start="2028-12-15" End="2029-01-30" State="WA" Name="Summer" />

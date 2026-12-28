@@ -43,7 +43,7 @@ public class SchoolHolidayFilterServiceTests
         var allStates = new HashSet<State>(Enum.GetValues<State>());
         var years = SchoolHolidayFilterService.GetAvailableYears(allStates);
         await Assert.That(years[0]).IsEqualTo(2025);
-        await Assert.That(years[^1]).IsEqualTo(2030);
+        await Assert.That(years[^1]).IsEqualTo(2032);
     }
 
     [Test]
