@@ -168,7 +168,7 @@ public static partial class SchoolHolidays
     /// </summary>
     internal static IOrderedEnumerable<(Date start, Date end, string name)> HolidaysForYears(State state, int? startYear, int yearCount)
     {
-        var first = startYear ?? DateTime.Now.Year;
+        var first = startYear ?? Clock.CurrentYear;
         var data = TermData(state);
         List<(Date start, Date end, string name)> list = [];
         for (var year = first; year <= first + yearCount - 1; year++)

@@ -1,16 +1,4 @@
-﻿2025
-    Jan 01 Wed - New Year's Day
-    Jan 27 Mon - Australia Day (observed)
-    Mar 03 Mon - Labour Day
-    Apr 18 Fri - Good Friday
-    Apr 20 Sun - Easter Sunday
-    Apr 21 Mon - Easter Monday
-    Apr 25 Fri - Anzac Day
-    Jun 02 Mon - Western Australia Day
-    Sep 29 Mon - King's Birthday
-    Dec 25 Thu - Christmas Day
-    Dec 26 Fri - Boxing Day
-2026
+﻿2026
     Jan 01 Thu - New Year's Day
     Jan 26 Mon - Australia Day
     Mar 02 Mon - Labour Day
@@ -82,3 +70,17 @@
     Nov 11 Mon - Western Australia Day
     Dec 25 Wed - Christmas Day
     Dec 26 Thu - Boxing Day
+2031
+    Jan 01 Wed - New Year's Day
+    Jan 27 Mon - Australia Day (observed)
+    Mar 10 Mon - Labour Day
+    Apr 11 Fri - Good Friday
+    Apr 12 Sat - Easter Saturday
+    Apr 13 Sun - Easter Sunday
+    Apr 14 Mon - Easter Monday
+    Apr 25 Fri - Anzac Day
+    Jun 09 Mon - King's Birthday
+    Sep 29 Mon - Show Day (Subject to proclamation)
+    Nov 10 Mon - Western Australia Day
+    Dec 25 Thu - Christmas Day
+    Dec 26 Fri - Boxing Day

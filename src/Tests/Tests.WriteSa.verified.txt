@@ -1,19 +1,4 @@
-﻿2025
-    Jan 01 Wed - New Year's Day
-    Jan 27 Mon - Australia Day (observed)
-    Mar 10 Mon - Adelaide Cup Day
-    Apr 18 Fri - Good Friday
-    Apr 19 Sat - Easter Saturday
-    Apr 20 Sun - Easter Sunday
-    Apr 21 Mon - Easter Monday
-    Apr 25 Fri - Anzac Day
-    Jun 09 Mon - King's Birthday
-    Oct 06 Mon - Labour Day
-    Dec 24 Wed - Christmas Eve (partial day)
-    Dec 25 Thu - Christmas Day
-    Dec 26 Fri - Proclamation and Boxing Day
-    Dec 31 Wed - New Year's Eve (partial day)
-2026
+﻿2026
     Jan 01 Thu - New Year's Day
     Jan 26 Mon - Australia Day
     Mar 09 Mon - Adelaide Cup Day
@@ -92,3 +77,18 @@
     Dec 25 Wed - Christmas Day
     Dec 26 Thu - Proclamation and Boxing Day
     Dec 31 Tue - New Year's Eve (partial day)
+2031
+    Jan 01 Wed - New Year's Day
+    Jan 27 Mon - Australia Day (observed)
+    Mar 10 Mon - Adelaide Cup Day
+    Apr 11 Fri - Good Friday
+    Apr 12 Sat - Easter Saturday
+    Apr 13 Sun - Easter Sunday
+    Apr 14 Mon - Easter Monday
+    Apr 25 Fri - Anzac Day
+    Jun 09 Mon - King's Birthday
+    Oct 06 Mon - Labour Day
+    Dec 24 Wed - Christmas Eve (partial day)
+    Dec 25 Thu - Christmas Day
+    Dec 26 Fri - Proclamation and Boxing Day
+    Dec 31 Wed - New Year's Eve (partial day)

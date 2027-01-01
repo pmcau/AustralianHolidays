@@ -5,7 +5,7 @@ public class HolidayService(TimeProvider timeProvider)
     protected TimeProvider TimeProvider { get; } = timeProvider;
 
     // Resolve a null start year against the injected TimeProvider rather than the static
-    // DateTime.Now used inside Holidays, so callers (and tests) can control "the current year".
+    // Clock used inside Holidays, so callers (and tests) can control "the current year".
     int OrCurrentYear(int? year) => year ?? TimeProvider.GetLocalNow().Year;
 
     public virtual IOrderedEnumerable<(Date date, State state, string name)> ForYears(int? startYear = null, int yearCount = 1) => Holidays.ForYears(OrCurrentYear(startYear), yearCount);

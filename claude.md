@@ -24,6 +24,8 @@ dotnet test --project src/Tests --treenode-filter "/*/*/*/TestMethodName"
 
 Tests use **TUnit** with **Verify** for snapshot testing. When holiday logic changes, snapshot files (`.verified.txt`, `.verified.md`, `.verified.csv`, etc.) need updating. Failed snapshots produce `.received.*` files — use a diff tool or accept them to update baselines. Some tests use inline snapshots (`.Snapshot("""...""")` in the test source), which produce no `.received.*` file; update the string in the test itself.
 
+`src/Tests` runs as if it were 2027: `ModuleInitializer` sets `Clock`, which the static API takes the current year from. The snapshots of a default range start at that year, and the readme embeds the `ExportToMarkdown` ones, so its tables stay at 2027 to 2031 until the year there is changed and the new snapshots accepted. A test that needs the current year reads `Clock.CurrentYear`, never `DateTime.Now`.
+
 ## Architecture
 
 ### Core Library (`src/AustralianHolidays/`)
