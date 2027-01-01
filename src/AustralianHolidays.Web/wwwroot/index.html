@@ -8,10 +8,11 @@
     <base href="/" />
     <!-- Preload critical resources -->
     <link rel="preload" href="css/app.css" as="style" />
-    <link rel="preload" href="_framework/blazor.webassembly.js" as="script" />
+    <link rel="preload" id="webassembly" />
     <link rel="preload" href="js/interop.js" as="script" />
     <link rel="stylesheet" href="_content/BlazorBoot/boot.css" />
     <link rel="stylesheet" href="css/app.css" />
+    <script type="importmap"></script>
 </head>
 
 <body>
@@ -30,7 +31,7 @@
         <a href="" class="reload">Reload</a>
         <a class="dismiss">X</a>
     </div>
-    <script src="_framework/blazor.webassembly.js" autostart="false"></script>
+    <script src="_framework/blazor.webassembly#[.{fingerprint}].js" autostart="false"></script>
     <script src="js/interop.js"></script>
     <script>
         window.themeManager.initializeTheme();
