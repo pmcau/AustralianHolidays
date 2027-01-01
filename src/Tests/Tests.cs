@@ -438,8 +438,7 @@ public class Tests
     static string WriteForState(HolidayCheck isHoliday)
     {
         var builder = new StringBuilder();
-        var now = DateTime.Now;
-        for (var year = now.Year - 1; year <= DateTime.Now.Year + 4; year++)
+        for (var year = Clock.CurrentYear - 1; year <= Clock.CurrentYear + 4; year++)
         {
             var start = new Date(year, 1, 1);
             var end = new Date(year, 12, 31);

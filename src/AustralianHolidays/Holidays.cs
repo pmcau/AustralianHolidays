@@ -7,7 +7,7 @@ public static partial class Holidays
     static Holidays()
     {
         states = Enum.GetValues<State>();
-        PopulateCache(DateTime.Now.Year - 1, 12);
+        PopulateCache(Clock.CurrentYear - 1, 12);
     }
 
     [MemberNotNull(nameof(cache))]
@@ -101,7 +101,7 @@ public static partial class Holidays
     }
 
     static int OrCurrentYear(int? year) =>
-        year ?? DateTime.Now.Year;
+        year ?? Clock.CurrentYear;
 
     public static IOrderedEnumerable<(Date date, string name)> NationalForYears(int? startYear = null, int yearCount = 1)
     {
