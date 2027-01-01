@@ -1,15 +1,4 @@
-﻿2025
-    Jan 01 Wed - New Year's Day
-    Jan 27 Mon - Australia Day (observed)
-    Mar 10 Mon - Eight Hours Day
-    Apr 18 Fri - Good Friday
-    Apr 21 Mon - Easter Monday
-    Apr 22 Tue - Easter Tuesday (Government employees only)
-    Apr 25 Fri - Anzac Day
-    Jun 09 Mon - King's Birthday
-    Dec 25 Thu - Christmas Day
-    Dec 26 Fri - Boxing Day
-2026
+﻿2026
     Jan 01 Thu - New Year's Day
     Jan 26 Mon - Australia Day
     Mar 09 Mon - Eight Hours Day
@@ -69,3 +58,15 @@
     Jun 10 Mon - King's Birthday
     Dec 25 Wed - Christmas Day
     Dec 26 Thu - Boxing Day
+2031
+    Jan 01 Wed - New Year's Day
+    Jan 27 Mon - Australia Day (observed)
+    Mar 10 Mon - Eight Hours Day
+    Apr 11 Fri - Good Friday
+    Apr 13 Sun - Easter Sunday
+    Apr 14 Mon - Easter Monday
+    Apr 15 Tue - Easter Tuesday (Government employees only)
+    Apr 25 Fri - Anzac Day
+    Jun 09 Mon - King's Birthday
+    Dec 25 Thu - Christmas Day
+    Dec 26 Fri - Boxing Day

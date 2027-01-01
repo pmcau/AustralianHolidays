@@ -1,145 +1,5 @@
 ﻿[
   {
-    "date": "2026-01-01",
-    "state": "NSW",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-01",
-    "state": "VIC",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "NSW",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "VIC",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-03-09",
-    "state": "VIC",
-    "name": "Labour Day"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "NSW",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "VIC",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-04",
-    "state": "NSW",
-    "name": "Easter Saturday"
-  },
-  {
-    "date": "2026-04-04",
-    "state": "VIC",
-    "name": "Easter Saturday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "NSW",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "VIC",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "NSW",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "VIC",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "NSW",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "VIC",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-27",
-    "state": "NSW",
-    "name": "Anzac Day (additional)"
-  },
-  {
-    "date": "2026-06-08",
-    "state": "NSW",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-06-08",
-    "state": "VIC",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-08-03",
-    "state": "NSW",
-    "name": "Bank Holiday"
-  },
-  {
-    "date": "2026-09-25",
-    "state": "VIC",
-    "name": "Friday before AFL Final (Subject to AFL schedule)"
-  },
-  {
-    "date": "2026-10-05",
-    "state": "NSW",
-    "name": "Labour Day"
-  },
-  {
-    "date": "2026-11-03",
-    "state": "VIC",
-    "name": "Melbourne Cup Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "NSW",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "VIC",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "NSW",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "VIC",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "NSW",
-    "name": "Christmas (additional)"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "VIC",
-    "name": "Christmas (additional)"
-  },
-  {
     "date": "2027-01-01",
     "state": "NSW",
     "name": "New Year\u0027s Day"
@@ -651,6 +511,126 @@
   },
   {
     "date": "2030-12-26",
+    "state": "VIC",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "NSW",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "VIC",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "NSW",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "VIC",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-03-10",
+    "state": "VIC",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "NSW",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "VIC",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "NSW",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "VIC",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "NSW",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "VIC",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "NSW",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "VIC",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "NSW",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "VIC",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "NSW",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "VIC",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-09-26",
+    "state": "VIC",
+    "name": "Friday before AFL Final (Subject to AFL schedule)"
+  },
+  {
+    "date": "2031-10-06",
+    "state": "NSW",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2031-11-04",
+    "state": "VIC",
+    "name": "Melbourne Cup Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "NSW",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "VIC",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "NSW",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-12-26",
     "state": "VIC",
     "name": "Boxing Day"
   }

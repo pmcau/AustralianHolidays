@@ -1,550 +1,5 @@
 ﻿[
   {
-    "date": "2026-01-01",
-    "state": "ACT",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-01",
-    "state": "NSW",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-01",
-    "state": "NT",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-01",
-    "state": "QLD",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-01",
-    "state": "SA",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-01",
-    "state": "TAS",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-01",
-    "state": "VIC",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-01",
-    "state": "WA",
-    "name": "New Year\u0027s Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "ACT",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "NSW",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "NT",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "QLD",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "SA",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "TAS",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "VIC",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-01-26",
-    "state": "WA",
-    "name": "Australia Day"
-  },
-  {
-    "date": "2026-03-02",
-    "state": "WA",
-    "name": "Labour Day"
-  },
-  {
-    "date": "2026-03-09",
-    "state": "ACT",
-    "name": "Canberra Day"
-  },
-  {
-    "date": "2026-03-09",
-    "state": "SA",
-    "name": "Adelaide Cup Day"
-  },
-  {
-    "date": "2026-03-09",
-    "state": "TAS",
-    "name": "Eight Hours Day"
-  },
-  {
-    "date": "2026-03-09",
-    "state": "VIC",
-    "name": "Labour Day"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "ACT",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "NSW",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "NT",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "QLD",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "SA",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "TAS",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "VIC",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-03",
-    "state": "WA",
-    "name": "Good Friday"
-  },
-  {
-    "date": "2026-04-04",
-    "state": "ACT",
-    "name": "Easter Saturday"
-  },
-  {
-    "date": "2026-04-04",
-    "state": "NSW",
-    "name": "Easter Saturday"
-  },
-  {
-    "date": "2026-04-04",
-    "state": "NT",
-    "name": "Easter Saturday"
-  },
-  {
-    "date": "2026-04-04",
-    "state": "QLD",
-    "name": "Easter Saturday"
-  },
-  {
-    "date": "2026-04-04",
-    "state": "SA",
-    "name": "Easter Saturday"
-  },
-  {
-    "date": "2026-04-04",
-    "state": "VIC",
-    "name": "Easter Saturday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "ACT",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "NSW",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "NT",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "QLD",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "SA",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "VIC",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-05",
-    "state": "WA",
-    "name": "Easter Sunday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "ACT",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "NSW",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "NT",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "QLD",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "SA",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "TAS",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "VIC",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-06",
-    "state": "WA",
-    "name": "Easter Monday"
-  },
-  {
-    "date": "2026-04-07",
-    "state": "TAS",
-    "name": "Easter Tuesday (Government employees only)"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "ACT",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "NSW",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "NT",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "QLD",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "SA",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "TAS",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "VIC",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-25",
-    "state": "WA",
-    "name": "Anzac Day"
-  },
-  {
-    "date": "2026-04-27",
-    "state": "ACT",
-    "name": "Anzac Day (additional)"
-  },
-  {
-    "date": "2026-04-27",
-    "state": "NSW",
-    "name": "Anzac Day (additional)"
-  },
-  {
-    "date": "2026-04-27",
-    "state": "WA",
-    "name": "Anzac Day (additional)"
-  },
-  {
-    "date": "2026-05-04",
-    "state": "NT",
-    "name": "May Day"
-  },
-  {
-    "date": "2026-05-04",
-    "state": "QLD",
-    "name": "Labour Day"
-  },
-  {
-    "date": "2026-06-01",
-    "state": "ACT",
-    "name": "Reconciliation Day"
-  },
-  {
-    "date": "2026-06-01",
-    "state": "WA",
-    "name": "Western Australia Day"
-  },
-  {
-    "date": "2026-06-08",
-    "state": "ACT",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-06-08",
-    "state": "NSW",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-06-08",
-    "state": "NT",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-06-08",
-    "state": "SA",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-06-08",
-    "state": "TAS",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-06-08",
-    "state": "VIC",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-08-03",
-    "state": "NSW",
-    "name": "Bank Holiday"
-  },
-  {
-    "date": "2026-08-03",
-    "state": "NT",
-    "name": "Picnic Day"
-  },
-  {
-    "date": "2026-09-25",
-    "state": "VIC",
-    "name": "Friday before AFL Final (Subject to AFL schedule)"
-  },
-  {
-    "date": "2026-09-28",
-    "state": "WA",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-10-05",
-    "state": "ACT",
-    "name": "Labour Day"
-  },
-  {
-    "date": "2026-10-05",
-    "state": "NSW",
-    "name": "Labour Day"
-  },
-  {
-    "date": "2026-10-05",
-    "state": "QLD",
-    "name": "King\u0027s Birthday"
-  },
-  {
-    "date": "2026-10-05",
-    "state": "SA",
-    "name": "Labour Day"
-  },
-  {
-    "date": "2026-11-03",
-    "state": "VIC",
-    "name": "Melbourne Cup Day"
-  },
-  {
-    "date": "2026-12-24",
-    "state": "NT",
-    "name": "Christmas Eve (partial day)"
-  },
-  {
-    "date": "2026-12-24",
-    "state": "QLD",
-    "name": "Christmas Eve (partial day)"
-  },
-  {
-    "date": "2026-12-24",
-    "state": "SA",
-    "name": "Christmas Eve (partial day)"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "ACT",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "NSW",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "NT",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "QLD",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "SA",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "TAS",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "VIC",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-25",
-    "state": "WA",
-    "name": "Christmas Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "ACT",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "NSW",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "NT",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "QLD",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "SA",
-    "name": "Proclamation Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "VIC",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-26",
-    "state": "WA",
-    "name": "Boxing Day"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "ACT",
-    "name": "Christmas (additional)"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "NSW",
-    "name": "Christmas (additional)"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "NT",
-    "name": "Christmas (additional)"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "QLD",
-    "name": "Christmas (additional)"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "SA",
-    "name": "Proclamation Day (additional)"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "TAS",
-    "name": "Boxing Day (observed)"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "VIC",
-    "name": "Christmas (additional)"
-  },
-  {
-    "date": "2026-12-28",
-    "state": "WA",
-    "name": "Christmas (additional)"
-  },
-  {
-    "date": "2026-12-31",
-    "state": "NT",
-    "name": "New Year\u0027s Eve (partial day)"
-  },
-  {
-    "date": "2026-12-31",
-    "state": "SA",
-    "name": "New Year\u0027s Eve (partial day)"
-  },
-  {
     "date": "2027-01-01",
     "state": "ACT",
     "name": "New Year\u0027s Day"
@@ -2676,6 +2131,511 @@
   },
   {
     "date": "2030-12-31",
+    "state": "SA",
+    "name": "New Year\u0027s Eve (partial day)"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "ACT",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "NSW",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "NT",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "QLD",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "SA",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "TAS",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "VIC",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-01",
+    "state": "WA",
+    "name": "New Year\u0027s Day"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "ACT",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "NSW",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "NT",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "QLD",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "SA",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "TAS",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "VIC",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-01-27",
+    "state": "WA",
+    "name": "Australia Day (observed)"
+  },
+  {
+    "date": "2031-03-10",
+    "state": "ACT",
+    "name": "Canberra Day"
+  },
+  {
+    "date": "2031-03-10",
+    "state": "SA",
+    "name": "Adelaide Cup Day"
+  },
+  {
+    "date": "2031-03-10",
+    "state": "TAS",
+    "name": "Eight Hours Day"
+  },
+  {
+    "date": "2031-03-10",
+    "state": "VIC",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2031-03-10",
+    "state": "WA",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "ACT",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "NSW",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "NT",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "QLD",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "SA",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "TAS",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "VIC",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-11",
+    "state": "WA",
+    "name": "Good Friday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "ACT",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "NSW",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "NT",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "QLD",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "SA",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "VIC",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-12",
+    "state": "WA",
+    "name": "Easter Saturday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "ACT",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "NSW",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "NT",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "QLD",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "SA",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "TAS",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "VIC",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-13",
+    "state": "WA",
+    "name": "Easter Sunday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "ACT",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "NSW",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "NT",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "QLD",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "SA",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "TAS",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "VIC",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-14",
+    "state": "WA",
+    "name": "Easter Monday"
+  },
+  {
+    "date": "2031-04-15",
+    "state": "TAS",
+    "name": "Easter Tuesday (Government employees only)"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "ACT",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "NSW",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "NT",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "QLD",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "SA",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "TAS",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "VIC",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-04-25",
+    "state": "WA",
+    "name": "Anzac Day"
+  },
+  {
+    "date": "2031-05-05",
+    "state": "NT",
+    "name": "May Day"
+  },
+  {
+    "date": "2031-05-05",
+    "state": "QLD",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2031-06-02",
+    "state": "ACT",
+    "name": "Reconciliation Day"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "ACT",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "NSW",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "NT",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "SA",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "TAS",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "VIC",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-06-09",
+    "state": "WA",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-08-04",
+    "state": "NT",
+    "name": "Picnic Day"
+  },
+  {
+    "date": "2031-09-26",
+    "state": "VIC",
+    "name": "Friday before AFL Final (Subject to AFL schedule)"
+  },
+  {
+    "date": "2031-09-29",
+    "state": "WA",
+    "name": "Show Day (Subject to proclamation)"
+  },
+  {
+    "date": "2031-10-06",
+    "state": "ACT",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2031-10-06",
+    "state": "NSW",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2031-10-06",
+    "state": "QLD",
+    "name": "King\u0027s Birthday"
+  },
+  {
+    "date": "2031-10-06",
+    "state": "SA",
+    "name": "Labour Day"
+  },
+  {
+    "date": "2031-11-04",
+    "state": "VIC",
+    "name": "Melbourne Cup Day"
+  },
+  {
+    "date": "2031-11-10",
+    "state": "WA",
+    "name": "Western Australia Day"
+  },
+  {
+    "date": "2031-12-24",
+    "state": "NT",
+    "name": "Christmas Eve (partial day)"
+  },
+  {
+    "date": "2031-12-24",
+    "state": "QLD",
+    "name": "Christmas Eve (partial day)"
+  },
+  {
+    "date": "2031-12-24",
+    "state": "SA",
+    "name": "Christmas Eve (partial day)"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "ACT",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "NSW",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "NT",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "QLD",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "SA",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "TAS",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "VIC",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-25",
+    "state": "WA",
+    "name": "Christmas Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "ACT",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "NSW",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "NT",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "QLD",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "SA",
+    "name": "Proclamation and Boxing Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "TAS",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "VIC",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-12-26",
+    "state": "WA",
+    "name": "Boxing Day"
+  },
+  {
+    "date": "2031-12-31",
+    "state": "NT",
+    "name": "New Year\u0027s Eve (partial day)"
+  },
+  {
+    "date": "2031-12-31",
     "state": "SA",
     "name": "New Year\u0027s Eve (partial day)"
   }
